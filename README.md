@@ -79,7 +79,7 @@ Large third-party datasets are not redistributed directly in this repository. To
 
 ```text
 Google Drive dataset bundle:
-[Click Here](https://drive.google.com/file/d/1YkOajjsXqoi-5EUgEQ6bYbEZQ5tzG2Oh/view?usp=sharing)
+https://drive.google.com/file/d/1YkOajjsXqoi-5EUgEQ6bYbEZQ5tzG2Oh/view?usp=sharing
 ```
 
 After downloading, place each dataset under the corresponding method directory. A typical layout is:
