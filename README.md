@@ -2,6 +2,8 @@
 
 This repository contains the source code and Jupyter notebooks for reproducing and adapting representative circuit graph neural network (GNN) works under a unified **functional similarity retrieval** benchmark. The benchmark evaluates whether existing circuit-GNN representations can retrieve the original circuit from a gallery when the query is a structurally transformed but functionally related resynthesized netlist.
 
+## [Supplementary document](Supplementary_Document.pdf) provide additional results that were omitted in the main paper due to space constraints.
+
 The repository supports benchmarking and reproduction for the following works:
 
 - **GNN-RE**
