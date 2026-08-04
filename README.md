@@ -109,23 +109,6 @@ The training notebooks use the following reported transformation set:
 | `LUT4` | LUT4 mapping |
 | `LUT6` | LUT6 / ABC9 mapping |
 
-Some legacy notebooks and output folders may still use the 12-task Yosys/ABC naming convention:
-
-| Legacy folder | Reported name |
-|---|---|
-| `01_original` | `Original` |
-| `02_balance` | grouped into `ABC-rewrite` when generic rewrites are collapsed |
-| `03_rewrite` | `ABC-rewrite` |
-| `04_refactor` | grouped into `ABC-rewrite` when generic rewrites are collapsed |
-| `05_deep` | grouped into `ABC-rewrite` when generic rewrites are collapsed |
-| `06_gs_and_or_not` | `AON` |
-| `07_gs_and_or_xor_not` | `AOXN` |
-| `08_gs_nand_not` | `NAND` |
-| `09_lib_area` | `Lib-A` |
-| `10_lib_delay` | `Lib-D` |
-| `11_lut4` | `LUT4` |
-| `12_lut6_abc9` | `LUT6` |
-
 The common STaR split used in the training notebooks is:
 
 | Split | Transformations |
