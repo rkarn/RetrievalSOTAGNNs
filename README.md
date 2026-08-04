@@ -1,161 +1,395 @@
-## Functionality-Aware Is Not Synthesis-Invariant: An End-to-End Audit of Circuit-GNN Representations
+# STaR: Synthesis-Transformation-Aware Retrieval for Functional Similarity Search in Circuit GNNs
 
-This repository contains the source code and Jupyter notebooks for reproducing and adapting representative circuit graph neural network (GNN) works under a unified **functional similarity retrieval** benchmark. The benchmark evaluates whether existing circuit-GNN representations can retrieve the original circuit from a gallery when the query is a structurally transformed but functionally related resynthesized netlist.
+This repository contains the source code, Jupyter notebooks, resynthesis flows, training scripts, and evaluation utilities for **STaR: Synthesis-Transformation-Aware Retrieval for Functional Similarity Search in Circuit GNNs**.
 
-## [Supplementary document](Supplementary_Document.pdf) provide additional results that were omitted in the main paper due to space constraints.
+STaR studies whether circuit graph neural network (GNN) representations remain discriminative when a gate-level netlist is transformed by function-preserving synthesis. The core retrieval task is simple: given a transformed query netlist, rank a gallery of original netlists so that the correct source circuit appears near the top. This makes synthesis robustness measurable through whole-netlist retrieval metrics rather than only through native task accuracy, node-level prediction quality, or pairwise similarity.
 
-The repository supports benchmarking and reproduction for the following works:
-
-- **GNN-RE**
-- **GNN4IP**
-- **AppGNN**
-- **TrojanSAINT**
-- **DeepGate**
-- **DeepGate2**
-- **DeepGate3**
-- **FGNN2**
-- **NetlistGNN / CircuitGNN**
-- **PolarGate**
-
-The overall flow unifies heterogeneous circuit-GNN repositories into a common Python/Yosys/ABC workflow for dataset parsing, model training or reproduction, test-set resynthesis, resynthesized graph parsing, model evaluation, retrieval evaluation, and graph-statistics extraction.
+At inference time, STaR is structure-only. It does not require simulation, truth-table generation, or formal equivalence checking to score a query against the gallery.
 
 ---
 
-## 1. Repository Structure
+## Supported Circuit-GNN Pipelines
 
-The repository contains the following notebooks:
+The repository supports reproduction and STaR adaptation for the following circuit-GNN and hardware-security works:
+
+1. **GNN-RE**
+2. **GNN4IP**
+3. **AppGNN**
+4. **TrojanSAINT**
+5. **DeepGate**
+6. **DeepGate2**
+7. **DeepGate3**
+8. **FGNN2**
+9. **NetlistGNN / CircuitGNN**
+10. **PolarGate**
+
+Each work has a dedicated training notebook of the form:
 
 ```text
-.
-├── README.md
-├── GNN-RE.ipynb
+Resynthesis_training_<WORK>.ipynb
+```
+
+Examples:
+
+```text
+Resynthesis_training_GNN-RE.ipynb
+Resynthesis_training_GNN4IP.ipynb
+Resynthesis_training_AppGNN.ipynb
+Resynthesis_training_TrojanSAINT.ipynb
+Resynthesis_training_DeepGATE.ipynb
+Resynthesis_training_DeepGATE2.ipynb
+Resynthesis_training_DeepGATE3.ipynb
+Resynthesis_training_FGNN2.ipynb
+Resynthesis_training_NetlistGNN.ipynb
+Resynthesis_training_PolarGATE.ipynb
+```
+
+---
+
+## Repository Layout
+
+A typical checkout is organized as follows:
+
+```text
+Retrieval_Known_GNN_Works/
+├── AppGNN/
+├── DeepGate/
+├── DeepGate2/
+├── DeepGate3/
+├── FGNN2/
+├── GNN-RE/
+├── GNN4IP/
+├── GraphSAINT/
+├── NetlistGNN/
+├── PolarGate/
+├── TrojanSAINT/
+│
+├── Resynthesis_training_GNN-RE.ipynb
+├── Resynthesis_training_GNN4IP.ipynb
+├── Resynthesis_training_AppGNN.ipynb
+├── Resynthesis_training_TrojanSAINT.ipynb
+├── Resynthesis_training_DeepGATE.ipynb
+├── Resynthesis_training_DeepGATE2.ipynb
+├── Resynthesis_training_DeepGATE3.ipynb
+├── Resynthesis_training_FGNN2.ipynb
+├── Resynthesis_training_NetlistGNN.ipynb
+├── Resynthesis_training_PolarGATE.ipynb
+│
 ├── Resynthesis_GNN-RE_datasets.ipynb
 ├── Resynthesis_GNN4IP_datasets.ipynb
 ├── Resynthesis_AppGNN_datasets.ipynb
 ├── Resynthesis_TrojanSAINT_datasets.ipynb
 ├── Resynthesis_DeepGate_datasets.ipynb
 ├── Resynthesis_DeepGate2_datasets.ipynb
-├── Resynthesis_DeepGate3_datasets.ipynb.ipynb
+├── Resynthesis_DeepGate3_datasets.ipynb
 ├── Resynthesis_FGNN2_datasets.ipynb
 ├── Resynthesis_NetlistGNN_datasets.ipynb
-└── Resynthesis_PolarGate_datasets.ipynb
+├── Resynthesis_PolarGate_datasets.ipynb
+│
+└── Supplementary_Document.pdf
 ```
 
-Each notebook is designed to be run independently for one reproduced method. The notebooks follow the same high-level structure:
-
-1. **Cell 1:** Parse or load the original dataset, define stable train/validation/test graph names, train or reproduce the model, and save checkpoints.
-2. **Cell 2:** Generate 12 Yosys/ABC resynthesis variants for the selected test-set netlists.
-3. **Cell 3:** Parse the resynthesized netlists into graph data.
-4. **Cell 4:** Evaluate the trained model on original and resynthesized graphs.
-5. **Cell 5:** Compute functional-similarity retrieval metrics.
-6. **Diagnostic/statistics cells:** Validate retrieval correctness and extract graph-level resynthesis statistics.
+The older `Resynthesis_<WORK>_datasets.ipynb` notebooks reproduce the original parsing, test-set resynthesis, and diagnostic evaluation flow. The newer `Resynthesis_training_<WORK>.ipynb` notebooks implement the full STaR training workflow over all available netlists.
 
 ---
 
-## 2. Benchmark Goal
+## STaR Transformation Set
 
-Existing circuit-GNN methods are usually evaluated using task-specific metrics such as node classification, IP-pair detection, Trojan detection, congestion prediction, or functionality-aware embedding losses. These metrics do not directly answer whether the learned representation can support whole-netlist functional retrieval under synthesis transformations.
+The training notebooks use the following reported transformation set:
 
-This repository converts each method into a common retrieval protocol:
-
-- The **gallery** contains original test netlists.
-- The **queries** contain original or resynthesized versions of the same test identities.
-- The model produces graph embeddings or pairwise similarity scores.
-- The retrieval system ranks gallery circuits for each query.
-- The correct match is the original circuit corresponding to the query identity.
-
-The main retrieval metrics are:
-
-- Recall@1
-- Recall@5
-- Recall@10
-- Mean Reciprocal Rank
-- Median Rank
-- Mean Rank
-
----
-
-## 3. Dataset Access
-
-Large third-party datasets are not redistributed directly in this repository. To run the notebooks, download the required datasets from each respective original GNN repository or from the prepared Google Drive dataset bundle.
-
-```text
-Google Drive dataset bundle:
-https://drive.google.com/file/d/1YkOajjsXqoi-5EUgEQ6bYbEZQ5tzG2Oh/view?usp=sharing
-```
-
-After downloading, place each dataset under the corresponding method directory. A typical layout is:
-
-```text
-Retrieval_Known_GNN_Works/
-├── GNN-RE/
-├── GNN4IP/
-├── AppGNN/
-├── TrojanSAINT/
-├── DeepGate/
-├── DeepGate2/
-├── DeepGate3/
-├── FGNN2/
-├── NetlistGNN/
-└── PolarGate/
-```
-
-Most notebooks search for repositories under these default roots:
-
-```python
-/home/rrk307/Desktop/rupesh_projects/Retrieval_Known_GNN_Works
-/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works
-```
-
-If your local path is different, update the `PROJECT_ROOT_CANDIDATES` variable near the top of each notebook.
-
----
-
-## 4. Dataset Notes by Method
-
-| Method | Expected dataset/source location |
+| Paper name | Description |
 |---|---|
-| GNN-RE | `GNN-RE/Netlist_to_graph/Circuits_datasets/Interconnected-Modules/` |
-| GNN4IP | Adapted GNN4IP-style pairwise flow using available arithmetic-module graph data |
-| AppGNN | `AppGNN/Netlist_to_graph/Circuits_datasets/example/` |
-| TrojanSAINT | `TrojanSAINT/nets_updated.zip` or extracted TrojanSAINT Verilog netlists |
-| DeepGate | Uses the available DeepGate data when present; otherwise falls back to the DeepGate2 dataset |
-| DeepGate2 | `DeepGate2/data/train/graphs.npz` and `DeepGate2/data/train/labels.npz` |
-| DeepGate3 | Uses the available DeepGate3 data when present; otherwise falls back to the DeepGate2 dataset |
-| FGNN2 | `FGNN2/Dataset/pretrain_dataset/` and `FGNN2/Dataset/pretrain_rawdata/` |
-| NetlistGNN / CircuitGNN | `NetlistGNN/data/` with processed NetlistGNN/CircuitGNN artifacts such as `superblue19_processed` |
-| PolarGate | `PolarGate/AIGDataset/PolarGate_processed/` and, when available, `PolarGate/AIGDataset/PolarGate_raw/` |
+| `Original` | Original source netlist copied without modification |
+| `ABC-rewrite` | Generic ABC rewrite outcome used to represent the generic rewrite family |
+| `AON` | AND/OR/NOT gate-set mapping |
+| `AOXN` | AND/OR/XOR/NOT gate-set mapping |
+| `NAND` | NAND/NOT-oriented gate-set mapping |
+| `Lib-A` | Library mapping optimized for area |
+| `Lib-D` | Library mapping optimized for delay |
+| `LUT4` | LUT4 mapping |
+| `LUT6` | LUT6 / ABC9 mapping |
 
-Some public repositories do not include all raw synthesizable netlists. In those cases, the notebooks use the closest available processed data or deterministic proxy netlists to enable the same resynthesis and retrieval protocol.
+Some legacy notebooks and output folders may still use the 12-task Yosys/ABC naming convention:
+
+| Legacy folder | Reported name |
+|---|---|
+| `01_original` | `Original` |
+| `02_balance` | grouped into `ABC-rewrite` when generic rewrites are collapsed |
+| `03_rewrite` | `ABC-rewrite` |
+| `04_refactor` | grouped into `ABC-rewrite` when generic rewrites are collapsed |
+| `05_deep` | grouped into `ABC-rewrite` when generic rewrites are collapsed |
+| `06_gs_and_or_not` | `AON` |
+| `07_gs_and_or_xor_not` | `AOXN` |
+| `08_gs_nand_not` | `NAND` |
+| `09_lib_area` | `Lib-A` |
+| `10_lib_delay` | `Lib-D` |
+| `11_lut4` | `LUT4` |
+| `12_lut6_abc9` | `LUT6` |
+
+The common STaR split used in the training notebooks is:
+
+| Split | Transformations |
+|---|---|
+| Training | `Original`, `ABC-rewrite`, `AON`, `NAND`, `Lib-D` |
+| Validation | `LUT6` |
+| Held-out test | `AOXN`, `Lib-A`, `LUT4` |
+
+The held-out rows reported in the paper are therefore:
+
+```text
+AOXN
+Lib-A
+LUT4
+All
+```
+
+where `All` aggregates the held-out test queries across `AOXN`, `Lib-A`, and `LUT4`.
 
 ---
 
-## 5. Environment Setup
+## Training Notebook Workflow
 
-The notebooks use Python, PyTorch, PyTorch Geometric, Yosys, and ABC.
+Each `Resynthesis_training_<WORK>.ipynb` notebook follows the same high-level structure.
 
-A typical Python environment is:
+### Cell 1: Resynthesize All Netlists
+
+Cell 1 generates all reported STaR resynthesis outcomes for the available source netlists of that work.
+
+Typical output folders include:
+
+```text
+<WORK>/<work>_functional_retrieval/star_resynthesized_netlists_reported8/
+```
+
+or, for GNN-RE:
+
+```text
+GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/
+```
+
+A successful Cell 1 creates one folder per reported outcome:
+
+```text
+Original/
+ABC-rewrite/
+AON/
+AOXN/
+NAND/
+Lib-A/
+Lib-D/
+LUT4/
+LUT6/
+```
+
+Common Cell 1 outputs include:
+
+```text
+*_resynthesis_manifest.csv
+*_resynthesis_completion_summary.csv
+*_resynthesis_failures.csv
+*_resynthesis_diversity_summary.csv
+_logs/
+_libs/
+_normalized_sources/
+```
+
+### Cell 2: Diagnostic Checks and Statistics
+
+Cell 2 verifies resynthesis coverage and consistency.
+
+Typical checks include:
+
+- expected number of source identities;
+- generated netlist count per transformation;
+- missing source/transformation pairs;
+- duplicate source/transformation pairs;
+- manifest consistency;
+- source-name consistency across transformations;
+- optional diversity summaries;
+- optional structural statistics.
+
+A successful Cell 2 run should show that every selected source identity exists for every reported transformation.
+
+### Cell 3: Native-Style Training with Resynthesized Netlists
+
+Cell 3 trains or evaluates the method using the native architecture, graph abstraction, and training assumptions of the corresponding work, but now using the STaR resynthesized netlists.
+
+This cell establishes the native-style STaR baseline.
+
+Typical outputs include:
+
+```text
+star_native_<work>_cell3/
+├── parsed_graphs/
+├── *_graph_metadata.csv
+├── *_parse_failures.csv
+├── *_training_history.csv
+├── *_eval_summary.csv
+├── retrieval_metrics/
+│   ├── *_retrieval_summary.csv
+│   └── *_retrieval_details.csv
+├── models/
+└── *_manifest.json
+```
+
+The native-style objective depends on the original work. Examples include:
+
+- graph or node classification for GNN-RE, AppGNN, and TrojanSAINT;
+- pairwise IP/source classification for GNN4IP;
+- node-probability prediction and functionality-aware embedding losses for DeepGate-family models;
+- functionality-aware contrastive learning for FGNN2;
+- signed-edge probability learning for PolarGate;
+- prediction or regression-style objectives for NetlistGNN/CircuitGNN.
+
+### Cell 4 and Later: Custom STaR Training
+
+Cell 4 and later cells train custom STaR-adapted models and scoring functions. These cells are used to inspect whether stronger source-equivalence objectives, enhanced features, descriptor models, or retrieval-specific GNN architectures improve held-out retrieval.
+
+Depending on the work, custom cells may include:
+
+- enhanced graph descriptors;
+- relation-aware GNNs;
+- signed-edge message passing;
+- source-aware contrastive losses;
+- supervised contrastive learning;
+- prototype alignment;
+- pairwise retrieval heads;
+- descriptor ensembles;
+- validation-tuned score fusion;
+- memory-safe descriptor-only variants;
+- scoring-only post-processing cells that do not retrain the model.
+
+Typical custom outputs include:
+
+```text
+star_custom_<work>_cell4/
+star_custom_<work>_cell4_v2_sigfast/
+star_enhanced_<work>_cell4_lite_descriptor/
+```
+
+with files such as:
+
+```text
+*_custom_retrieval_summary.csv
+*_custom_retrieval_details.csv
+*_descriptor_only_retrieval_summary.csv
+*_gnn_only_retrieval_summary.csv
+*_pair_eval_summary.csv
+*_eval_summary.csv
+*_embeddings.npz
+*_embedding_metadata.csv
+*_manifest.json
+models/
+retrieval_metrics/
+```
+
+The paper reports the best valid held-out test-set configuration for each method.
+
+---
+
+## Notebook Mapping by Work
+
+| Work | Main training notebook | Notes |
+|---|---|---|
+| GNN-RE | `Resynthesis_training_GNN-RE.ipynb` | Generates and trains on the GNN-RE reported STaR netlists. |
+| GNN4IP | `Resynthesis_training_GNN4IP.ipynb` | Reuses the GNN-RE resynthesized dataset because GNN4IP uses the same source netlist family. |
+| AppGNN | `Resynthesis_training_AppGNN.ipynb` | Resynthesizes all AppGNN netlists and evaluates native/custom AppGNN-style retrieval. |
+| TrojanSAINT | `Resynthesis_training_TrojanSAINT.ipynb` | Includes robust resynthesis handling and sampling-style native training. |
+| DeepGate | `Resynthesis_training_DeepGATE.ipynb` | Uses the reproduced DeepGate setup; may use the DeepGate2 dataset fallback. |
+| DeepGate2 | `Resynthesis_training_DeepGATE2.ipynb` | Resynthesizes and trains on the DeepGate2 dataset. |
+| DeepGate3 | `Resynthesis_training_DeepGATE3.ipynb` | Reuses DeepGate2-style dataset artifacts where appropriate. |
+| FGNN2 | `Resynthesis_training_FGNN2.ipynb` | Supports balanced identity selection for memory-safe training. |
+| NetlistGNN / CircuitGNN | `Resynthesis_training_NetlistGNN.ipynb` | Uses NetlistGNN/CircuitGNN-style graph construction and descriptor-enhanced retrieval. |
+| PolarGate | `Resynthesis_training_PolarGATE.ipynb` | Uses signed AIG-style graph data and PolarGate-style probability/signed-edge supervision. |
+
+---
+
+## Recommended Execution Order
+
+Run notebooks from the repository root:
 
 ```bash
-conda create -n circuit_retrieval python=3.10 -y
-conda activate circuit_retrieval
+cd /home/rrk307/Desktop/rupesh_projects/Retrieval_Known_GNN_Works
+jupyter notebook
+```
 
+Then open the desired notebook:
+
+```text
+Resynthesis_training_<WORK>.ipynb
+```
+
+Run cells in order:
+
+1. Cell 1: generate all reported STaR resynthesis outcomes;
+2. Cell 2: verify resynthesis coverage and diagnostics;
+3. Cell 3: train/evaluate the native-style model;
+4. Cell 4 and later: train custom STaR models or run scoring-only post-processing.
+
+For example:
+
+```text
+Resynthesis_training_DeepGATE3.ipynb
+```
+
+Expected flow:
+
+```text
+Cell 1 -> Cell 2 -> Cell 3 -> Cell 4 -> optional post-processing cells
+```
+
+---
+
+## Environment Requirements
+
+The notebooks were developed with Python, PyTorch, PyTorch Geometric, Yosys, and ABC.
+
+Recommended Python packages:
+
+```bash
 pip install numpy pandas scipy scikit-learn matplotlib networkx tqdm
-pip install torch torchvision torchaudio
+pip install torch
 pip install torch-geometric
 ```
 
-Install `torch` and `torch-geometric` according to your CUDA and PyTorch version if the above generic installation is not suitable.
+Install PyTorch and PyTorch Geometric according to the CUDA and Python versions of your machine.
 
-The resynthesis cells use Yosys and ABC. The notebooks currently assume:
+The resynthesis cells require:
 
-```python
-YOSYS_BIN = "/home/rrk307/yosys/yosys"
+- Python 3.9 or newer;
+- Jupyter Notebook or JupyterLab;
+- Yosys;
+- ABC;
+- PyTorch;
+- PyTorch Geometric.
+
+Many notebooks expect a local Yosys binary such as:
+
+```text
+/home/rrk307/yosys/yosys
 ```
 
-If Yosys is installed elsewhere, update `YOSYS_BIN` in each notebook.
+If your Yosys binary is installed elsewhere, update the relevant notebook variable:
 
-Check Yosys with:
+```python
+YOSYS_BIN = "/path/to/yosys"
+```
+
+or edit:
+
+```python
+YOSYS_BIN_CANDIDATES = [
+    "/path/to/yosys",
+]
+```
+
+Check your Yosys installation with:
+
+```bash
+yosys -V
+```
+
+or:
 
 ```bash
 /home/rrk307/yosys/yosys -V
@@ -163,65 +397,15 @@ Check Yosys with:
 
 ---
 
-## 6. Resynthesis Tasks
+## Common Output Directories
 
-The benchmark creates 12 netlist variants for each selected test circuit.
-
-| Task ID | Folder name | Description |
-|---|---|---|
-| 01 | `01_original` | Original netlist copy |
-| 02 | `02_balance` | ABC balancing |
-| 03 | `03_rewrite` | ABC rewriting |
-| 04 | `04_refactor` | ABC refactoring |
-| 05 | `05_deep` | Deeper ABC optimization sequence |
-| 06 | `06_gs_and_or_not` | AND/OR/NOT gate-set mapping |
-| 07 | `07_gs_and_or_xor_not` | AND/OR/XOR/NOT gate-set mapping |
-| 08 | `08_gs_nand_not` | NAND/NOT gate-set mapping |
-| 09 | `09_lib_area` | Area-oriented GENLIB mapping |
-| 10 | `10_lib_delay` | Delay-oriented GENLIB mapping |
-| 11 | `11_lut4` | LUT4 mapping |
-| 12 | `12_lut6_abc9` | LUT6 / ABC9-style mapping |
-
-In several reproduced flows, `02_balance`, `03_rewrite`, `04_refactor`, and `05_deep` produce identical structural statistics. In the paper, these can be grouped into a compact row called `ABC-rewrite`. The notebooks still preserve all 12 folders for reproducibility.
-
----
-
-## 7. Running the Benchmark
-
-Run each notebook independently. The recommended workflow for each notebook is:
-
-1. Run **Cell 1** to parse/load the original dataset, define stable splits, train/reproduce the model, and save checkpoints.
-2. Run **Cell 2** to generate 12 resynthesized test-set netlist variants using Yosys/ABC.
-3. Run **Cell 3** to parse resynthesized netlists into graph artifacts.
-4. Run **Cell 4** to evaluate the reproduced model on original and resynthesized variants.
-5. Run **Cell 5** to compute functional-similarity retrieval metrics.
-6. Run diagnostics/statistics cells to verify retrieval correctness and extract graph-level resynthesis statistics.
-
-Suggested notebook order:
-
-```text
-GNN-RE.ipynb
-Resynthesis_GNN-RE_datasets.ipynb
-Resynthesis_GNN4IP_datasets.ipynb
-Resynthesis_AppGNN_datasets.ipynb
-Resynthesis_TrojanSAINT_datasets.ipynb
-Resynthesis_DeepGate2_datasets.ipynb
-Resynthesis_DeepGate3_datasets.ipynb.ipynb
-Resynthesis_DeepGate_datasets.ipynb
-Resynthesis_FGNN2_datasets.ipynb
-Resynthesis_NetlistGNN_datasets.ipynb
-Resynthesis_PolarGate_datasets.ipynb
-```
-
----
-
-## 8. Main Output Structure
-
-Each method writes its results into a method-specific functional retrieval folder.
+Each work writes outputs inside a work-specific `*_functional_retrieval` directory.
 
 Examples:
 
 ```text
+GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/
+GNN4IP/gnn4ip_functional_retrieval/
 AppGNN/appgnn_functional_retrieval/
 TrojanSAINT/trojansaint_functional_retrieval/
 DeepGate/deepgate_functional_retrieval/
@@ -232,262 +416,322 @@ NetlistGNN/netlistgnn_functional_retrieval/
 PolarGate/polargate_functional_retrieval/
 ```
 
-Typical outputs include:
+Common subfolders include:
 
 ```text
 raw_graph_data/
-    per_graph_npz/
-    raw_graph_metadata.csv
-    raw_netlist_mapping.csv
-    cell1_split_manifest.json
-    cell1_train_graph_names.csv
-    cell1_val_graph_names.csv
-    cell1_test_graph_names.csv
-
-resynthesized_netlists/
-    01_original/
-    02_balance/
-    03_rewrite/
-    04_refactor/
-    05_deep/
-    06_gs_and_or_not/
-    07_gs_and_or_xor_not/
-    08_gs_nand_not/
-    09_lib_area/
-    10_lib_delay/
-    11_lut4/
-    12_lut6_abc9/
-    _logs/
-    _libs/
-    *_resynthesis_manifest.csv
-    *_resynthesis_completion_summary.csv
-    *_resynthesis_diversity_summary.csv
-
-resynthesized_graph_data/
-    per_graph_npz/
-    graph_metadata.csv
-    graph_coverage_by_task.csv
-    parsed_graph_diversity_summary.csv
-    task_gate_type_summary.csv
-
-*_reproduced_model/
-    model checkpoint
-    training_history.csv
-    model_manifest.json
-
-*_resynthesis_model_eval/
-    model evaluation summaries
-    graph embeddings
-    plots
-
-*_resynthesis_retrieval_eval/
-    retrieval_summary_*.csv
-    retrieval_ranks_*.csv
-    retrieval_top*.csv
-    graph_embeddings_cache_*.npz
-    retrieval_eval_manifest_*.json
-
-*_selected_graph_statistics_all12/
-    per_graph_structural_stats.csv
-    per_graph_drift_vs_original.csv
-    task_structural_summary_all_tasks.csv
-    selected_resynthesis_graph_statistics.csv
-    selected_resynthesis_graph_statistics_latex_table.tex
+star_resynthesized_netlists_reported8/
+star_native_<work>_cell3/
+star_custom_<work>_cell4/
+star_custom_<work>_cell4_v2_sigfast/
+retrieval_metrics/
+models/
+parsed_graphs/
 ```
 
 ---
 
-## 9. Retrieval Protocol
+## Key Result Files
 
-For every method, the retrieval protocol is:
+The most important files are the native/custom evaluation summaries and retrieval summaries.
 
-1. Use `01_original` versions of the Cell-1 test identities as the gallery.
-2. Use original or resynthesized versions of the same identities as queries.
-3. Compute graph embeddings or pairwise scores using the reproduced method-specific model.
-4. Rank gallery circuits for each query.
-5. Report Recall@1, Recall@5, Recall@10, MRR, median rank, and mean rank.
+### Native-style Cell 3 files
 
-For embedding-based models, retrieval uses cosine similarity between graph embeddings. For GNN4IP, the primary retrieval score is the native learned pairwise `pairhead` score because GNN4IP is a pairwise IP-similarity model. Cosine retrieval is also computed as a secondary diagnostic.
+```text
+star_native_<work>_cell3/*_eval_summary.csv
+star_native_<work>_cell3/retrieval_metrics/*_retrieval_summary.csv
+star_native_<work>_cell3/retrieval_metrics/*_retrieval_details.csv
+```
 
----
+### Custom Cell 4 files
 
-## 10. Evaluation Metrics
+```text
+star_custom_<work>_cell4/*_eval_summary.csv
+star_custom_<work>_cell4/retrieval_metrics/*_custom_retrieval_summary.csv
+star_custom_<work>_cell4/retrieval_metrics/*_custom_retrieval_details.csv
+star_custom_<work>_cell4/*_embeddings.npz
+star_custom_<work>_cell4/*_manifest.json
+```
 
-The model-evaluation metrics depend on the original objective of each method.
+### Descriptor-only and scoring-only files
 
-For classification-based methods, the evaluation reports:
+Some works use descriptor-only or retuned scoring summaries. These may include:
 
-- Accuracy
-- Precision
-- Recall
-- F1-score
+```text
+*_DESCRIPTOR_FINAL_retrieval_summary.csv
+*_RETUNED_FUSION_retrieval_summary.csv
+*_SCORING_METHOD_COMPARISON.csv
+*_descriptor_only_retrieval_summary.csv
+*_signature_only_retrieval_summary.csv
+```
 
-For representation-learning or regression-style methods without valid resynthesized labels, the evaluation reports method-specific representation diagnostics, such as:
-
-- Prediction mean
-- Prediction standard deviation
-- Cosine similarity to the original embedding
-- L2 distance to the original embedding
-
-For FGNN2, the evaluation reports contrastive similarity diagnostics:
-
-- Mean true-original similarity
-- Mean best-negative similarity
-- True-minus-best-negative margin
-- Fraction of queries whose true match beats all negatives
+When multiple variants exist, use the best validated held-out result reported by the notebook.
 
 ---
 
-## 11. Structural Statistics
+## Metrics
 
-The benchmark also extracts graph-level structural statistics for each resynthesis transformation. These statistics explain why certain transformations are easier or harder for retrieval.
+STaR uses original netlists as gallery entries and transformed netlists as queries.
 
-The extracted statistics include:
+Main retrieval metrics:
 
-- Nodes
-- Edges
-- Directed depth
-- Average fan-in
-- Average fan-out
-- Maximum fan-in
-- Maximum fan-out
-- Graph density
-- Weakly connected components
-- Node/gate-type entropy
-- Gate-composition L1 drift from the original graph
-- Raw structural drift from the original graph
-- Percentage change in nodes, edges, and depth
-
-Each method-specific statistics cell saves a CSV summary and a LaTeX table.
-
----
-
-## 12. Diagnostics
-
-Several notebooks include diagnostic checks to verify the retrieval pipeline. These diagnostics inspect:
-
-- Embedding-cache shape and metadata alignment
-- Whether original queries retrieve themselves correctly
-- Whether saved retrieval ranks match recomputed similarity scores
-- Whether repeated metrics are caused by identical resynthesized artifacts
-- Whether task-pair graph hashes or structural signatures collapse across transformations
-
-These diagnostics are important because some resynthesis transformations generate identical or near-identical graph artifacts.
-
----
-
-## 13. Reproduced Methods
-
-| Work | Original task | Adaptation in this benchmark |
+| Metric | Meaning | Direction |
 |---|---|---|
-| GNN-RE | Hardware reverse engineering / module classification | Node classification + graph-embedding retrieval |
-| GNN4IP | Hardware IP piracy detection / pairwise similarity | Pairwise classification + pairhead retrieval |
-| AppGNN | Gate/module-level classification | Node classification + graph-embedding retrieval |
-| TrojanSAINT | Hardware Trojan detection | Trojan-node classification + graph-embedding retrieval |
-| DeepGate | Circuit representation learning | Embedding diagnostics + retrieval |
-| DeepGate2 | Functionality-aware circuit representation learning | Probability/embedding diagnostics + retrieval |
-| DeepGate3 | Scalable circuit representation learning | Probability/embedding diagnostics + retrieval |
-| FGNN2 | Functionality-aware contrastive pretraining | Contrastive similarity diagnostics + retrieval |
-| NetlistGNN / CircuitGNN | Heterogeneous circuit representation / congestion prediction | Regression/embedding diagnostics + retrieval |
-| PolarGate | Polarity-aware AIG representation learning | Probability/embedding diagnostics + retrieval |
+| `R@1` | Fraction of queries whose correct original source is ranked first | Higher is better |
+| `R@5` | Fraction of queries whose correct source appears in the top 5 | Higher is better |
+| `R@10` | Fraction of queries whose correct source appears in the top 10 | Higher is better |
+| `MRR` | Mean reciprocal rank of the correct source | Higher is better |
+| `MedianRank` / `Med.` | Median rank of the correct source | Lower is better |
+| `MeanRank` / `Mean` | Mean rank of the correct source | Lower is better |
+
+Classification-oriented works additionally report:
+
+```text
+accuracy
+precision
+recall
+F1
+confusion matrix
+classification report
+```
+
+Embedding-oriented works report method-specific diagnostics, such as:
+
+- prediction mean and standard deviation;
+- probability prediction RMSE;
+- correlation;
+- transformed-to-original cosine similarity;
+- L2 displacement;
+- true-source similarity;
+- best-negative similarity;
+- similarity margin;
+- fraction of queries where the true source outranks every negative.
 
 ---
 
-## 14. Important Notes
+## Paper Table Mapping
 
-- Some public repositories do not include all raw datasets or synthesizable sources.
-- DeepGate and DeepGate3 may fall back to the DeepGate2 dataset when their own prepared datasets are unavailable.
-- NetlistGNN uses topology-derived proxy Verilog sources when original synthesizable netlists are not available.
-- GNN4IP is adapted as a GNN4IP-style pairwise model when the original collected dataset is unavailable.
-- Resynthesis can be time-consuming, so most notebooks restrict resynthesis to Cell-1 test identities.
-- Full 12-task outputs are preserved even when paper tables group repeated transformations as `ABC-rewrite`.
+The paper reports two main post-training result tables.
+
+### Classification-oriented pipelines
+
+Classification-oriented pipelines:
+
+- GNN-RE
+- GNN4IP
+- TrojanSAINT
+- AppGNN
+
+Rows:
+
+```text
+AOXN
+Lib-A
+LUT4
+All
+```
+
+Columns:
+
+```text
+Acc., Prec., Rec., F1, R@1, R@5, R@10, MRR, Med., Mean
+```
+
+### Embedding-oriented pipelines
+
+Embedding-oriented pipelines:
+
+- DeepGate
+- DeepGate2
+- DeepGate3
+- FGNN2
+- PolarGate
+- NetlistGNN / CircuitGNN
+
+Rows:
+
+```text
+AOXN
+Lib-A
+LUT4
+All
+```
+
+Columns:
+
+```text
+method-specific diagnostics, R@1, R@5, R@10, MRR, Med., Mean
+```
 
 ---
 
-## 15. How to Add a New Circuit-GNN Method
+## Dataset Reuse Notes
 
-To add another circuit-GNN method:
+### GNN4IP
 
-1. Parse or load the method's original dataset.
-2. Save stable train/validation/test graph names.
-3. Train or load the method-specific model.
-4. Generate the 12 Yosys/ABC resynthesis variants for the test identities.
-5. Parse resynthesized netlists into graph artifacts.
-6. Evaluate the trained model on every resynthesis task.
-7. Compute retrieval metrics using original netlists as the gallery.
-8. Run retrieval diagnostics and structural-statistics extraction.
+GNN4IP uses the same source netlist family as GNN-RE in this repository. Its training notebook therefore reuses the GNN-RE STaR resynthesized netlists instead of regenerating a separate resynthesis dataset.
 
-The key requirement is that each circuit must have a stable `graph_label_name`, which aligns the original and resynthesized versions of the same circuit.
+### DeepGate and DeepGate3
+
+In the reproduced setup, DeepGate and DeepGate3 may reuse DeepGate2 dataset artifacts or DeepGate2-style graph data. The corresponding notebooks include path discovery and fallback logic for this case.
+
+### FGNN2
+
+FGNN2 can use a large pretraining dataset. For memory-safe training, the notebook may select a balanced subset of source identities while ensuring coverage across the reported STaR transformations.
+
+### TrojanSAINT
+
+TrojanSAINT includes robust handling for Verilog extraction, inferred leaf-cell models, and fallback resynthesis strategies. The notebook writes detailed manifest and failure summaries.
 
 ---
 
-## 16. Troubleshooting
+## Reproducing the Paper Results
+
+A typical reproduction workflow is:
+
+1. Clone or place all original circuit-GNN repositories under the repository root.
+2. Install Python, PyTorch, PyTorch Geometric, Yosys, and ABC.
+3. Open the relevant `Resynthesis_training_<WORK>.ipynb` notebook.
+4. Run Cell 1 to generate all reported STaR transformations.
+5. Run Cell 2 to verify resynthesis coverage.
+6. Run Cell 3 to obtain the native-style baseline.
+7. Run Cell 4 and later cells to obtain custom STaR-trained results.
+8. Use the best held-out test-set summary for the paper table.
+
+The paper reports the held-out transformations:
+
+```text
+AOXN
+Lib-A
+LUT4
+```
+
+and their aggregate:
+
+```text
+All
+```
+
+---
+
+## Troubleshooting
 
 ### Yosys not found
 
-Update the path in the notebook:
+Update the notebook path:
 
 ```python
 YOSYS_BIN = "/path/to/yosys"
 ```
 
-### Dataset not found
-
-Check that the dataset is placed under the expected method directory, or update:
+or edit:
 
 ```python
-PROJECT_ROOT_CANDIDATES
+YOSYS_BIN_CANDIDATES = [
+    "/path/to/yosys",
+]
 ```
 
-### Missing raw sources
-
-Some methods ship processed graph data but not synthesizable Verilog or BENCH files. Use the prepared Google Drive dataset bundle or run the method-specific proxy-source generation provided in the notebook.
-
-### Resynthesis failures
+### ABC or mapping failure
 
 Inspect:
 
 ```text
-resynthesized_netlists/_logs/
 *_resynthesis_failures.csv
 *_resynthesis_manifest.csv
+_logs/
 ```
 
-Some notebooks include repair cells for failed resynthesis cases.
+Some notebooks include fallback rewriting or wrapper-generation logic.
 
-### Repeated retrieval values
+### Missing graph identities
 
-Repeated retrieval values often indicate that two or more resynthesis transformations produced identical graph artifacts. Check the task-pair identity matrices saved under:
+Run Cell 2 and inspect:
 
 ```text
-*_selected_graph_statistics_all12/
+*_coverage_by_task.csv
+*_completion_summary.csv
+*_missing*.csv
+```
+
+Every selected source identity should exist for every reported transformation before training.
+
+### Kernel dies during training
+
+Use the memory-safe variants included in Cell 4 or later cells. These usually rely on:
+
+- descriptor-only retrieval;
+- smaller batches;
+- capped identity subsets;
+- cached graph descriptors;
+- no repeated reparsing;
+- no large all-pairs tensors.
+
+### Rerunning after a crash
+
+Most custom cells write caches and CSV files. If a cell supports resume or caching, it reuses existing artifacts. Otherwise, remove the specific output folder before rerunning that cell.
+
+---
+
+## Clean Rerun
+
+To rerun a specific work from scratch, remove the generated STaR output folders for that work. For example:
+
+```bash
+rm -rf AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8
+rm -rf AppGNN/appgnn_functional_retrieval/star_native_appgnn_cell3
+rm -rf AppGNN/appgnn_functional_retrieval/star_custom_appgnn_cell4
+```
+
+Then rerun the corresponding `Resynthesis_training_<WORK>.ipynb` notebook from Cell 1.
+
+Do not delete the original downloaded repository files unless you intend to reclone them.
+
+---
+
+## Supplementary Material
+
+Additional structural statistics, omitted tables, and extended results are provided in:
+
+```text
+Supplementary_Document.pdf
 ```
 
 ---
 
-## 17. Citation
+## Citation
 
-If you use this repository, please cite the benchmark paper:
+If you use this repository, cite the STaR paper and the corresponding original circuit-GNN works used in your experiment.
 
 ```bibtex
-@article{functional_retrieval_benchmark,
-  title   = {Functional Similarity Retrieval as a Benchmark for Circuit Graph Representation Learning},
-  author  = {Anonymous},
-  journal = {Under review},
-  year    = {2026}
+@article{star2026retrieval,
+  title={STaR: Synthesis-Transformation-Aware Retrieval for Functional Similarity Search in Circuit GNNs},
+  author={Anonymous},
+  year={2026}
 }
 ```
 
-Please also cite the original papers for the reproduced methods when using their adapted results.
+Also cite the original methods as appropriate:
+
+- GNN-RE
+- GNN4IP
+- AppGNN
+- TrojanSAINT
+- DeepGate
+- DeepGate2
+- DeepGate3
+- FGNN2
+- NetlistGNN / CircuitGNN
+- PolarGate
 
 ---
 
-## 18. License
+## License and Original Repositories
 
-This repository is intended for academic research and reproducibility. Individual datasets and third-party repositories may have their own licenses. Please follow the license terms of each original project when downloading or using its dataset.
+This repository contains STaR adaptation code, reproduction notebooks, and evaluation scripts. The original circuit-GNN works may have their own licenses, data-use restrictions, and citation requirements. Follow the license and citation terms of each original repository and dataset.
 
 ---
 
-## 19. Acknowledgment
+## Summary
 
-This benchmark builds on public circuit-GNN, hardware-security, and EDA representation-learning repositories. The goal is to provide a common resynthesis-based retrieval protocol so that future circuit-GNN methods can be evaluated under a shared functional-similarity benchmark.
+STaR provides an end-to-end workflow for synthesis-transformation-aware whole-netlist retrieval. The `Resynthesis_training_<WORK>.ipynb` notebooks extend the earlier resynthesis-only evaluation flow by generating all reported transformations, verifying coverage, training native-style baselines, and training custom retrieval models. The final outputs support direct paper-table reporting for both classification-oriented and embedding-oriented circuit-GNN pipelines.
