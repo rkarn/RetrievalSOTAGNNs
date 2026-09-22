@@ -162,6 +162,11 @@ All
 
 where `All` aggregates the held-out test queries across `AOXN`, `Lib-A`, and `LUT4`.
 
+
+The cell-level outputs of the repository-level analysis notebooks are collected under `STaR_budget_cost_hyperparameterTuning_robustness/` rather than being mixed with the work-specific training artifacts. In particular, `Compare_encoder_time.ipynb` contains the encoder-inference cost analysis for the evaluated pipelines; `Compute_cost.ipynb` measures full-gallery STaR ranking and exhaustive CEC cost; `Hyperparameter_tuning_loss_impact.ipynb` evaluates the STaR loss weights, temperature, score-fusion settings, and their retrieval sensitivity; `Practical_robustness.ipynb` evaluates robustness to internal-wire renaming, PI/PO renaming, port-order shuffling, and assignment rewriting; and `STaR vs ExhaustiveCheck.ipynb` studies budgeted/top-\(K\) formal verification and the cost of using STaR to pre-filter candidates before CEC. These notebooks and their location are also listed in the repository-level analysis section above. :contentReference[oaicite:0]{index=0}
+
+Their generated artifacts are retained in the corresponding subdirectories of `STaR_budget_cost_hyperparameterTuning_robustness/`, including `_star_budgeted_ec/`, `_star_budgeted_ec_v2/`, `_star_budgeted_ec_v3/`, `_star_budgeted_ec_v4/`, and `_star_proxy_budgeted_verification/` for budgeted verification experiments; `_star_cost_comparison/`, `_star_full_gallery_cost/`, `_star_full_gallery_cost_v2/`, `_star_full_gallery_cost_final/`, and `_star_full_gallery_cost_final_v4/` for computational-cost measurements; `_star_hparam_sensitivity/` for hyperparameter-sensitivity results; and `_star_practical_robustness_v2/` and `_star_practical_robustness_v2_all10/` for the practical naming/interface robustness experiments. These folders preserve the CSV summaries, detailed per-query results, timing outputs, intermediate experiment artifacts, and other files produced by the respective notebook cells. :contentReference[oaicite:1]{index=1}
+
 ---
 
 ## Training Notebook Workflow
