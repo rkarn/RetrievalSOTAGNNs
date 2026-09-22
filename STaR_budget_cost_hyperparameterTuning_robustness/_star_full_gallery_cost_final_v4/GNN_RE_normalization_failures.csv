@@ -1,0 +1,1030 @@
+pipeline,source_key,source_file,status,log
+GNN-RE,testaddmul16bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Test_add_mul_16_bit_Syn_65nm.v,all_strategies_failed,"5.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U356.CI is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U634.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U356.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U647.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U648.B is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U64.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U648.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U653.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U657.B is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U657.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U656.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U669.B is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U669.CI is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U669.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U182.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U618.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U356.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U655.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U691.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U688.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U674.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U700.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U696.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U183.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U704.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U184.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U713.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U708.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U103.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\U44.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\U34.A is used but has no driver.
+Warning: Wire add_mul_16_bit.\U33.A is used but has no driver.
+ERROR: Found 118 problems in 'check -assert'.
+"
+GNN-RE,testaddmulcombine16bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Test_add_mul_combine_16_bit_Syn_65nm.v,all_strategies_failed,"s no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U250.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U646.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U647.B is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U647.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U651.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U641.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U684.B is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U683.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U41.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U684.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U692.B is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U692.CI is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U692.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U104.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U701.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U696.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U700.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U709.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U707.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U191.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U192.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U712.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U716.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U198.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U197.A is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\adder_1/U66.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\adder_1/U67.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\adder_1/U68.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\adder_1/U69.S is used but has no driver.
+ERROR: Found 122 problems in 'check -assert'.
+"
+GNN-RE,testaddmulcomp16bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Test_add_mul_comp_16_bit_Syn_65nm.v,all_strategies_failed,"it.\multiplier_1/U676.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U673.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U678.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U679.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U146.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U298.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U695.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U26.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U411.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U411.CI is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U704.B is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U714.B is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U714.CI is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U37.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U714.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U722.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U725.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U731.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U728.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U62.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U140.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U734.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U719.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U736.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U744.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U746.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U146.B is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\U44.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\U35.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\U34.A is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\U33.A is used but has no driver.
+ERROR: Found 114 problems in 'check -assert'.
+"
+GNN-RE,testaddmulcompsub16bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Test_add_mul_comp_sub_16_bit_Syn_65nm.v,all_strategies_failed,"ning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U413.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U665.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U665.CI is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U665.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U612.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U625.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U244.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U384.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U662.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U689.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U687.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U132.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U699.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U702.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U134.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U705.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U133.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U710.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U711.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U712.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U163.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U163.A0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U115.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U115.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U107.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U100.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U92.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U92.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U89.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\U89.B1 is used but has no driver.
+ERROR: Found 125 problems in 'check -assert'.
+"
+GNN-RE,testaddmulmix16bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Test_add_mul_mix_16_bit_Syn_65nm.v,all_strategies_failed,"er_1/U1053.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1046.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1014.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1140.B0 is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1076.BN is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1297.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1301.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1124.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1195.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1118.A is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\BUFH_X1M_A9TH' referenced in module `\add_mul_mix_16_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U537.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U449.A1 is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U101.A1 is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1045.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1053.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1046.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1014.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1140.B0 is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1076.BN is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1297.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1301.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1124.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1195.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U1118.A is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+"
+GNN-RE,testaddmulsub16bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Test_add_mul_sub_16_bit_Syn_65nm.v,all_strategies_failed,"b_16_bit.\multiplier_1/U697.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U696.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U700.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U701.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U692.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U705.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U709.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U710.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U422.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U166.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U714.B is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U714.CI is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U723.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U720.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U160.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U728.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U730.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U725.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U736.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U171.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U744.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U179.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U189.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U145.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U117.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U116.A0 is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U116.B1 is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U114.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U112.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U110.A is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U99.A0 is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\U99.B1 is used but has no driver.
+ERROR: Found 120 problems in 'check -assert'.
+"
+GNN-RE,trainaddmul32bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_32_bit_Syn_65nm.v,all_strategies_failed,"9.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1566.A0 is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1377.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1574.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1581.A0 is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1582.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1584.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1100.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1226.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1423.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1596.CI is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1079.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1206.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1602.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1603.B0 is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1606.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1610.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1612.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1613.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1613.CI is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1613.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1105.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1574.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1640.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1835.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1102.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1532.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1181.B is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1085.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1102.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1358.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1364.A is used but has no driver.
+ERROR: Found 244 problems in 'check -assert'.
+"
+GNN-RE,trainaddmul4bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_4_bit_Syn_65nm.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\OAI21_X0P7M_A9TH' referenced in module `\add_mul_4_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_4_bit.\multiplier_1/U10.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U32.B is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U32.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U53.S is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U50.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U34.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\U12.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\U11.A is used but has no driver.
+ERROR: Found 8 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\OAI21_X0P7M_A9TH' referenced in module `\add_mul_4_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_4_bit.\multiplier_1/U10.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U32.B is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U32.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U53.S is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U50.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\multiplier_1/U34.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\U12.A is used but has no driver.
+Warning: Wire add_mul_4_bit.\U11.A is used but has no driver.
+ERROR: Found 8 problems in 'check -assert'.
+"
+GNN-RE,trainaddmul64bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_64_bit_Syn_65nm.v,all_strategies_failed,"_bit.\multiplier_1/U2381.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U22.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U9491.CI is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1519.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U116.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U177.AN is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U9272.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U9305.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U9369.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U9399.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U898.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1706.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2289.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1188.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1190.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1549.A1 is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1697.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U147.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1554.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3332.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U281.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2368.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2427.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1206.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2274.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2097.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3240.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U7010.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2408.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U302.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U6872.B is used but has no driver.
+Warning: Wire add_mul_64_bit.\U129.A is used but has no driver.
+ERROR: Found 1624 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcombine32bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_combine_32_bit_Syn_65nm.v,all_strategies_failed,"tiplier_1/U1565.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1459.B0 is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U265.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U114.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1984.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1027.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1031.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1035.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1037.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1038.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1039.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1039.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1043.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1044.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1046.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1048.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1049.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1055.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1023.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1041.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1090.A1 is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1091.B0 is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1093.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1048.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1097.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1105.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1107.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1084.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1451.A is used but has no driver.
+ERROR: Found 298 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcombine4bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_combine_4_bit_Syn_65nm.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\INV_X1M_A9TH' referenced in module `\add_mul_combine_4_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U17.A is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U2.B is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U2.A is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U24.A is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U51.S is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U23.A is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\adder_1/U5.S is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\adder_1/U6.S is used but has no driver.
+ERROR: Found 8 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\INV_X1M_A9TH' referenced in module `\add_mul_combine_4_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U17.A is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U2.B is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U2.A is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U24.A is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U51.S is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\multiplier_1/U23.A is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\adder_1/U5.S is used but has no driver.
+Warning: Wire add_mul_combine_4_bit.\adder_1/U6.S is used but has no driver.
+ERROR: Found 8 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcombine64bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_combine_64_bit_Syn_65nm.v,all_strategies_failed,"ultiplier_1/U2498.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U8983.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U8986.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U641.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U8989.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U8993.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1408.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U8998.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1404.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1395.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U9001.CI is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U9003.B is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1292.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1294.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1303.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1313.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1364.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1425.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1328.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1915.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U120.B is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1977.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U213.B is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U2537.B is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U4420.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U1924.B is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5631.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U2412.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U2386.B is used but has no driver.
+ERROR: Found 1704 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcomp32bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_comp_32_bit_Syn_65nm.v,all_strategies_failed,"ier_1/U1633.B0 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1316.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2047.B is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U128.A0 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2052.B is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1624.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2058.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2059.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2060.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2072.A0 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1332.A0 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2093.B0 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2076.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2102.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1344.A0 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2049.B0 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2049.A0 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2117.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1493.B is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1213.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2117.B is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U153.B is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1730.B is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1735.B is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2035.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1017.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1027.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1183.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1212.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1714.A is used but has no driver.
+ERROR: Found 220 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcomp4bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_comp_4_bit_Syn_65nm.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\AO21B_X1M_A9TH' referenced in module `\add_mul_comp_4_bit' in cell `\comparator_1/U1' is not part of the design.
+
+
+[icells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U47.S is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U5.B is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U5.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U28.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U44.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U26.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\U13.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\U12.A is used but has no driver.
+ERROR: Found 8 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\AO21B_X1M_A9TH' referenced in module `\add_mul_comp_4_bit' in cell `\comparator_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U47.S is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U5.B is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U5.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U28.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U44.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\multiplier_1/U26.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\U13.A is used but has no driver.
+Warning: Wire add_mul_comp_4_bit.\U12.A is used but has no driver.
+ERROR: Found 8 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcomp64bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_comp_64_bit_Syn_65nm.v,all_strategies_failed,"d_mul_comp_64_bit.\multiplier_1/U9136.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U9167.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U181.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U9225.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U150.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U9251.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U9258.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U9264.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U858.B is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U105.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2433.B is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U5811.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U188.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1240.B is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U5726.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1248.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U140.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1680.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1869.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U139.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2074.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2068.B is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U168.B0 is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1771.B is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1732.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1208.B is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2865.B is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2515.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1292.B is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\U129.A is used but has no driver.
+ERROR: Found 1669 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcompsub2bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_comp_sub_2_bit_Syn_65nm.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\NOR2_X0P5M_A9TH' referenced in module `\add_mul_comp_sub_2_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_comp_sub_2_bit.\U20.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_2_bit.\subtractor_1/U5.A is used but has no driver.
+ERROR: Found 2 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\NOR2_X0P5M_A9TH' referenced in module `\add_mul_comp_sub_2_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_sub_2_bit.\U20.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_2_bit.\subtractor_1/U5.A is used but has no driver.
+ERROR: Found 2 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcompsub32bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_comp_sub_32_bit_Syn_65nm.v,all_strategies_failed,"no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1313.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1313.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2317.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2290.A0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1095.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1823.B0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U226.CI is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1639.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1623.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2865.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1083.B0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U185.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2298.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1027.A0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2494.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1899.A0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1266.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2908.B0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U171.A0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2920.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U3013.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1604.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2354.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1243.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1282.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1448.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1460.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2471.A is used but has no driver.
+ERROR: Found 199 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcompsub4bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_comp_sub_4_bit_Syn_65nm.v,all_strategies_failed,"mul_comp_sub_4_bit.\multiplier_1/U52.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U23.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U23.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U24.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U49.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U14.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U35.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U30.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U37.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U32.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U31.A1 is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\INV_X1M_A9TH' referenced in module `\add_mul_comp_sub_4_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U52.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U23.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U23.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U24.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U49.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\multiplier_1/U14.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U37.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U35.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U35.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U33.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U32.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U31.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U30.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_4_bit.\U30.B1 is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulcompsub64bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_comp_sub_64_bit_Syn_65nm.v,all_strategies_failed,"B0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\U368.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1683.B0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2221.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1122.A0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1782.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U257.C is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1127.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1130.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1153.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1160.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1171.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1206.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1209.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1204.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1271.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1194.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1795.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1805.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1270.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1599.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1742.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1737.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3351.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3081.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U102.A0 is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3877.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U191.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1164.A is used but has no driver.
+ERROR: Found 1528 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulmix32bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_mix_32_bit_Syn_65nm.v,all_strategies_failed,"Wire add_mul_mix_32_bit.\multiplier_1/U1395.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2690.B is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1010.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U190.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2315.CI is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2702.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2035.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1967.B0 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1914.B is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2784.B is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2726.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2191.B0 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1449.B is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U250.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2909.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1452.A0 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2944.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2951.CI is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2951.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U120.B is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1365.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U155.B0 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2542.B is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1121.A0 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1409.A0 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U110.B is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1248.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1270.A is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U117.A0 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1772.B is used but has no driver.
+ERROR: Found 120 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulmix64bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_mix_64_bit_Syn_65nm.v,all_strategies_failed,"_64_bit.\multiplier_1/U12507.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12510.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12511.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12512.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12513.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12517.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12518.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12556.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12557.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12559.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U262.A is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U11996.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U5372.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12293.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2099.A is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U10642.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3098.A is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2377.B is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12294.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U11219.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U4359.A is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2796.B is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U11122.B is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2839.B is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U10964.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U197.A is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U4724.A is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U10598.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U8679.B0 is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U12235.S is used but has no driver.
+ERROR: Found 1073 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulsub2bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_sub_2_bit_Syn_65nm.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\NOR2_X0P5M_A9TH' referenced in module `\add_mul_sub_2_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_sub_2_bit.\U23.B1 is used but has no driver.
+Warning: Wire add_mul_sub_2_bit.\U17.A1 is used but has no driver.
+ERROR: Found 2 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\NOR2_X0P5M_A9TH' referenced in module `\add_mul_sub_2_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_sub_2_bit.\U23.B1 is used but has no driver.
+Warning: Wire add_mul_sub_2_bit.\U17.A1 is used but has no driver.
+ERROR: Found 2 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulsub32bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_sub_32_bit_Syn_65nm.v,all_strategies_failed,"
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1872.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1386.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U156.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2322.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U143.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2376.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2240.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1962.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2455.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2455.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1443.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U194.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2252.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1361.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U103.A0 is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U138.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1680.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1680.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1360.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U258.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2647.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2647.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2649.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U2649.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1415.B is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U133.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1127.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1166.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1702.A is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U217.B is used but has no driver.
+ERROR: Found 218 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulsub4bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_sub_4_bit_Syn_65nm.v,all_strategies_failed,"the design.
+
+
+[icells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_sub_4_bit.\U34.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U34.B1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U33.B1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U33.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U32.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U31.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U30.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U29.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U14.B0 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U4.A is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U16.A is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U13.B is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U13.A is used but has no driver.
+ERROR: Found 13 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\INV_X1M_A9TH' referenced in module `\add_mul_sub_4_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U14.B0 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U13.B is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U13.A is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U16.A is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\multiplier_1/U4.A is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U34.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U34.B1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U32.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U31.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U33.B1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U33.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U30.A1 is used but has no driver.
+Warning: Wire add_mul_sub_4_bit.\U29.A1 is used but has no driver.
+ERROR: Found 13 problems in 'check -assert'.
+"
+GNN-RE,trainaddmulsub64bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Train_add_mul_sub_64_bit_Syn_65nm.v,all_strategies_failed,"er.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U7470.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3231.AN is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U8222.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U8317.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U8344.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U8430.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\U520.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\U448.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\U415.B0 is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\U416.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\U412.B1 is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\U412.A0 is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\U410.B0 is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1275.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2351.A0 is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U191.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1330.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U4162.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2864.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1311.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1764.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1833.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2410.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2843.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3286.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2451.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3264.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3434.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U5852.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3240.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1863.B is used but has no driver.
+ERROR: Found 1563 problems in 'check -assert'.
+"
+GNN-RE,validateaddmul8bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Validate_add_mul_8_bit_Syn_65nm.v,all_strategies_failed,"4.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U185.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U186.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U187.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U189.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U188.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U168.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U119.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U173.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U191.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U136.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U181.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U195.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U196.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U196.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U124.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U198.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U201.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U121.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U202.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U200.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U122.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U206.B is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U207.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U208.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U123.B is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U125.B is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U128.B is used but has no driver.
+Warning: Wire add_mul_8_bit.\U23.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\U22.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\U24.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\U21.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\U20.A is used but has no driver.
+Warning: Wire add_mul_8_bit.\U19.A is used but has no driver.
+ERROR: Found 47 problems in 'check -assert'.
+"
+GNN-RE,validateaddmulcombine8bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Validate_add_mul_combine_8_bit_Syn_65nm.v,all_strategies_failed,"driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U169.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U170.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U168.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U165.A is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U171.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U176.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U180.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U181.A is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U178.A is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U181.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U183.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U189.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U188.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U14.A is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U190.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U192.A is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U195.B is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U196.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U198.B is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U200.B is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U202.B is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U205.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\adder_1/intadd_0/U7.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\adder_1/intadd_0/U6.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\adder_1/intadd_0/U3.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\adder_1/intadd_0/U5.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\adder_1/intadd_0/U4.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\adder_1/intadd_0/U2.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U115.A is used but has no driver.
+ERROR: Found 48 problems in 'check -assert'.
+"
+GNN-RE,validateaddmulcomp8bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Validate_add_mul_comp_8_bit_Syn_65nm.v,all_strategies_failed,"83.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U185.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U187.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U186.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U166.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U16.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U171.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U189.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U128.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U179.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U193.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U194.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U196.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U197.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U194.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U200.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U201.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U12.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U199.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U19.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U206.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U205.B is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U207.S is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U11.B is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U159.B is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U104.B is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\U25.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\U23.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\U22.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\U20.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\U19.A is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\U18.A is used but has no driver.
+ERROR: Found 47 problems in 'check -assert'.
+"
+GNN-RE,validateaddmulcompsub8bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Validate_add_mul_comp_sub_8_bit_Syn_65nm.v,all_strategies_failed,"ut has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U187.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U15.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U14.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U197.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U196.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U198.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U200.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U19.B is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\U62.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\U61.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\U60.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\U55.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\U53.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\U51.B1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U130.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_2/U1.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_2/U10.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_2/U9.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_2/U14.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_2/U16.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_2/U15.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_2/U17.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_1/U5.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_1/U7.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_1/U10.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_1/U12.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_1/U13.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_1/U17.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\subtractor_1/U16.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\U70.A is used but has no driver.
+ERROR: Found 62 problems in 'check -assert'.
+"
+GNN-RE,validateaddmulmix8bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Validate_add_mul_mix_8_bit_Syn_65nm.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\OAI21_X1P4M_A9TH' referenced in module `\add_mul_mix_8_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U13.A0 is used but has no driver.
+ERROR: Found 1 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\OAI21_X1P4M_A9TH' referenced in module `\add_mul_mix_8_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_gnnre_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U13.A0 is used but has no driver.
+ERROR: Found 1 problems in 'check -assert'.
+"
+GNN-RE,validateaddmulsub8bitsyn65nm,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/GNN-RE/Netlist_to_graph/STaR_Resynthesized_Datasets_Reported8/Interconnected-Modules/Original/Validate_add_mul_sub_8_bit_Syn_65nm.v,all_strategies_failed,"river.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U195.S is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U194.S is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U16.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U196.S is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U18.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U199.B is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U200.S is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U14.B is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U201.S is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U206.S is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\U59.B1 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\U58.B1 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\U57.B1 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\U54.B1 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\U53.B1 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\U51.B1 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U145.S is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_2/U1.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_2/U9.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_2/U10.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_2/U11.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_2/U15.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_2/U16.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_2/U17.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_1/U1.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_1/U10.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_1/U12.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_1/U11.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_1/U13.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_1/U17.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\subtractor_1/U16.A is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\U66.A is used but has no driver.
+ERROR: Found 62 problems in 'check -assert'.
+"

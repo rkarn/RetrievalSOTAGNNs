@@ -1,0 +1,80 @@
+\begin{table*}[t]
+    \centering
+    \caption{Practical robustness under naming and assignment perturbations
+    for all evaluated pipelines. Perturbed netlists are used as queries and
+    original normalized circuits as the gallery. Retrieval uses a
+    name-insensitive structural descriptor extracted after Yosys
+    normalization with inferred leaf-cell models. EC-auto denotes
+    out-of-the-box Yosys/ABC equivalence setup without manually supplied
+    PI/PO correspondence. EC fail/unknown includes interface mismatch,
+    setup failure, timeout, and unknown proof outcomes.}
+    \label{tab:practical_name_robustness_all10}
+    \scriptsize
+    \setlength{\tabcolsep}{2.2pt}
+    \renewcommand{\arraystretch}{1.02}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}llrrrrrr@{}}
+        \toprule
+        \textbf{Pipeline} &
+        \textbf{Perturbation} &
+        \textbf{N} &
+        \textbf{R@1} &
+        \textbf{R@10} &
+        \textbf{MRR} &
+        \textbf{EC-auto cert.} &
+        \textbf{EC fail/unk.} \\
+        \midrule
+        GNN-RE & Internal rename & 10 & 1.000 & 1.000 & 1.000 & 0.900 & 0.100 \\
+         & PI/PO rename & 10 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 10 & 1.000 & 1.000 & 1.000 & 0.900 & 0.100 \\
+         & Assignment rewrite & 10 & 0.100 & 0.300 & 0.203 & 0.000 & 1.000 \\
+        \midrule
+        GNN4IP & Internal rename & 10 & 1.000 & 1.000 & 1.000 & 0.900 & 0.100 \\
+         & PI/PO rename & 10 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 10 & 1.000 & 1.000 & 1.000 & 0.900 & 0.100 \\
+         & Assignment rewrite & 10 & 0.000 & 0.000 & 0.024 & 0.000 & 1.000 \\
+        \midrule
+        AppGNN & Internal rename & 10 & 1.000 & 1.000 & 1.000 & 0.800 & 0.200 \\
+         & PI/PO rename & 10 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 10 & 1.000 & 1.000 & 1.000 & 0.800 & 0.200 \\
+         & Assignment rewrite & 10 & 0.000 & 0.700 & 0.174 & 0.000 & 1.000 \\
+        \midrule
+        TrojanSAINT & Internal rename & 9 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & PI/PO rename & 9 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 9 & 0.889 & 1.000 & 0.944 & 0.000 & 1.000 \\
+         & Assignment rewrite & 9 & 0.000 & 0.000 & 0.044 & 0.000 & 1.000 \\
+        \midrule
+        DeepGate & Internal rename & 9 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & PI/PO rename & 9 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 9 & 0.889 & 1.000 & 0.944 & 1.000 & 0.000 \\
+         & Assignment rewrite & 9 & 0.889 & 1.000 & 0.926 & 1.000 & 0.000 \\
+        \midrule
+        DeepGate2 & Internal rename & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & PI/PO rename & 10 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & Assignment rewrite & 10 & 0.900 & 1.000 & 0.950 & 1.000 & 0.000 \\
+        \midrule
+        DeepGate3 & Internal rename & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & PI/PO rename & 10 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & Assignment rewrite & 10 & 0.900 & 1.000 & 0.950 & 1.000 & 0.000 \\
+        \midrule
+        FGNN2 & Internal rename & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & PI/PO rename & 10 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & Assignment rewrite & 10 & 0.700 & 1.000 & 0.808 & 1.000 & 0.000 \\
+        \midrule
+        NetlistGNN & Internal rename & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & PI/PO rename & 10 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & Assignment rewrite & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+        \midrule
+        PolarGate & Internal rename & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & PI/PO rename & 10 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+         & Port-order shuffle & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+         & Assignment rewrite & 10 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table*}

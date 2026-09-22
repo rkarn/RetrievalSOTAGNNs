@@ -1,0 +1,34 @@
+\begin{table}[t]
+    \centering
+    \caption{Measured full-gallery computational cost. 
+    STaR timing includes cosine scoring and complete ranking over all 
+    original-gallery candidates using precomputed representations; 
+    encoder inference, artifact loading, and preprocessing are excluded. 
+    Exhaustive EC reports measured Yosys proof time for configured examples 
+    only when every gallery candidate is checked; ``--'' denotes an EC 
+    experiment that was not run or did not complete exhaustively.}
+    \label{tab:full_gallery_cost}
+    \scriptsize
+    \setlength{\tabcolsep}{2.0pt}
+    \renewcommand{\arraystretch}{1.05}
+    \resizebox{\columnwidth}{!}{%
+    \begin{tabular}{@{}lrrrrr@{}}
+        \toprule
+        \textbf{Pipeline} & \textbf{Gallery} & \textbf{Rank Q} & \textbf{STaR rank} & \textbf{EC Q} & \textbf{Exh. EC} \\
+        & & & \textbf{(ms/q)} & & \textbf{(s/q)} \\
+        \midrule
+        GNN-RE & -- & -- & -- & -- & -- \\
+        GNN4IP & -- & -- & -- & -- & -- \\
+        AppGNN & -- & -- & -- & -- & -- \\
+        TrojanSAINT & -- & -- & -- & -- & -- \\
+        DeepGate & -- & -- & -- & -- & -- \\
+        DeepGate2 & -- & -- & -- & -- & -- \\
+        DeepGate3 & -- & -- & -- & -- & -- \\
+        FGNN2 & -- & -- & -- & -- & -- \\
+        NetlistGNN & -- & -- & -- & -- & -- \\
+        PolarGate & -- & -- & -- & -- & -- \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table}

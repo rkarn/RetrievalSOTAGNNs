@@ -1,0 +1,1062 @@
+group,source_id,source_name,perturbation,gold_path,query_path,ec_status,ec_reason,ec_certified,ec_time_s,ec_backend,stdout_tail,stderr_tail
+GNN-RE,GNN-RE::Test_add_mul_sub_16_bit_Syn_65nm,Test_add_mul_sub_16_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Test_add_mul_sub_16_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Test_add_mul_sub_16_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,14.271682648919523,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Test_add_mul_sub_16_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Test_add_mul_sub_16_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_sub_16_bit"":
+Result_mul[16]
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=15324
+"
+GNN-RE,GNN-RE::Test_add_mul_sub_16_bit_Syn_65nm,Test_add_mul_sub_16_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Test_add_mul_sub_16_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Test_add_mul_sub_16_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,5.367605449166149,interface,,
+GNN-RE,GNN-RE::Test_add_mul_sub_16_bit_Syn_65nm,Test_add_mul_sub_16_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Test_add_mul_sub_16_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Test_add_mul_sub_16_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,14.86365166073665,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Test_add_mul_sub_16_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Test_add_mul_sub_16_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_sub_16_bit"":
+Result_mul[16]
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_sub_16_bit"":
+Result_mul[16]
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=15260
+"
+GNN-RE,GNN-RE::Test_add_mul_sub_16_bit_Syn_65nm,Test_add_mul_sub_16_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Test_add_mul_sub_16_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Test_add_mul_sub_16_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,3.367478437256068,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Test_add_mul_sub_16_bit_Syn_65nm__assignment_rewrite.v:6626: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=21180
+"
+GNN-RE,GNN-RE::Train_add_mul_4_bit_Syn_65nm,Train_add_mul_4_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_4_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Train_add_mul_4_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,1.268614447209984,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_4_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_4_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10568
+"
+GNN-RE,GNN-RE::Train_add_mul_4_bit_Syn_65nm,Train_add_mul_4_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_4_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Train_add_mul_4_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.4081296781077981,interface,,
+GNN-RE,GNN-RE::Train_add_mul_4_bit_Syn_65nm,Train_add_mul_4_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_4_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Train_add_mul_4_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,1.0846219100058079,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_4_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_4_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10300
+"
+GNN-RE,GNN-RE::Train_add_mul_4_bit_Syn_65nm,Train_add_mul_4_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_4_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_4_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.2576463343575597,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_4_bit_Syn_65nm__assignment_rewrite.v:410: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12452
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_32_bit_Syn_65nm,Train_add_mul_combine_32_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_32_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Train_add_mul_combine_32_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,41.183380155824125,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_32_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_32_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.01 sec
+","__MAXRSS_KB__=26128
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_32_bit_Syn_65nm,Train_add_mul_combine_32_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_32_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Train_add_mul_combine_32_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,14.898536200169474,interface,,
+GNN-RE,GNN-RE::Train_add_mul_combine_32_bit_Syn_65nm,Train_add_mul_combine_32_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_32_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Train_add_mul_combine_32_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,45.17734361393377,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_32_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_32_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.01 sec
+","__MAXRSS_KB__=25880
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_32_bit_Syn_65nm,Train_add_mul_combine_32_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_32_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_combine_32_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,7.784249209333211,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_combine_32_bit_Syn_65nm__assignment_rewrite.v:20568: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=39952
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_4_bit_Syn_65nm,Train_add_mul_combine_4_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_4_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Train_add_mul_combine_4_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,1.2306468156166375,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_4_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_4_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10644
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_4_bit_Syn_65nm,Train_add_mul_combine_4_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_4_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Train_add_mul_combine_4_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.3870922150090337,interface,,
+GNN-RE,GNN-RE::Train_add_mul_combine_4_bit_Syn_65nm,Train_add_mul_combine_4_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_4_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Train_add_mul_combine_4_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,1.1244663847610354,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_4_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_4_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10264
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_4_bit_Syn_65nm,Train_add_mul_combine_4_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_4_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_combine_4_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.22342164581641555,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_combine_4_bit_Syn_65nm__assignment_rewrite.v:371: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12308
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_64_bit_Syn_65nm,Train_add_mul_combine_64_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Train_add_mul_combine_64_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,157.82943865610287,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_64_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_64_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.02 sec
+","__MAXRSS_KB__=66272
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_64_bit_Syn_65nm,Train_add_mul_combine_64_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Train_add_mul_combine_64_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,50.006281718146056,interface,,
+GNN-RE,GNN-RE::Train_add_mul_combine_64_bit_Syn_65nm,Train_add_mul_combine_64_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Train_add_mul_combine_64_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,148.35871273977682,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_64_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_combine_64_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.02 sec
+","__MAXRSS_KB__=65720
+"
+GNN-RE,GNN-RE::Train_add_mul_combine_64_bit_Syn_65nm,Train_add_mul_combine_64_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_combine_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_combine_64_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,27.144799264147878,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_combine_64_bit_Syn_65nm__assignment_rewrite.v:67213: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=105640
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_2_bit_Syn_65nm,Train_add_mul_comp_2_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_2_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Train_add_mul_comp_2_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,0.5929886261001229,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_2_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_2_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10116
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_2_bit_Syn_65nm,Train_add_mul_comp_2_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_2_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Train_add_mul_comp_2_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.17654884373769164,interface,,
+GNN-RE,GNN-RE::Train_add_mul_comp_2_bit_Syn_65nm,Train_add_mul_comp_2_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_2_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Train_add_mul_comp_2_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,0.5896002477966249,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_2_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_2_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10264
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_2_bit_Syn_65nm,Train_add_mul_comp_2_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_2_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_comp_2_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.1295428262092173,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_comp_2_bit_Syn_65nm__assignment_rewrite.v:104: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=11888
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_64_bit_Syn_65nm,Train_add_mul_comp_64_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Train_add_mul_comp_64_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,162.099605652038,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_64_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_64_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.01 sec
+","__MAXRSS_KB__=68008
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_64_bit_Syn_65nm,Train_add_mul_comp_64_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Train_add_mul_comp_64_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,52.962197058368474,interface,,
+GNN-RE,GNN-RE::Train_add_mul_comp_64_bit_Syn_65nm,Train_add_mul_comp_64_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Train_add_mul_comp_64_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,165.25483298813924,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_64_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_64_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.03 sec
+","__MAXRSS_KB__=67960
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_64_bit_Syn_65nm,Train_add_mul_comp_64_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_comp_64_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,29.29853049432859,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_comp_64_bit_Syn_65nm__assignment_rewrite.v:69753: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=108312
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_sub_2_bit_Syn_65nm,Train_add_mul_comp_sub_2_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_sub_2_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Train_add_mul_comp_sub_2_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,0.9312133002094924,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_sub_2_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_sub_2_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_comp_sub_2_bit"":
+Result_sub1[2]
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10260
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_sub_2_bit_Syn_65nm,Train_add_mul_comp_sub_2_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_sub_2_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Train_add_mul_comp_sub_2_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.32054081838577986,interface,,
+GNN-RE,GNN-RE::Train_add_mul_comp_sub_2_bit_Syn_65nm,Train_add_mul_comp_sub_2_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_sub_2_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Train_add_mul_comp_sub_2_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,0.9065287727862597,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_sub_2_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Train_add_mul_comp_sub_2_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_comp_sub_2_bit"":
+Result_sub1[2]
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_comp_sub_2_bit"":
+Result_sub1[2]
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10348
+"
+GNN-RE,GNN-RE::Train_add_mul_comp_sub_2_bit_Syn_65nm,Train_add_mul_comp_sub_2_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_comp_sub_2_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_comp_sub_2_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.19017915520817041,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_comp_sub_2_bit_Syn_65nm__assignment_rewrite.v:256: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12220
+"
+GNN-RE,GNN-RE::Train_add_mul_sub_64_bit_Syn_65nm,Train_add_mul_sub_64_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_sub_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Train_add_mul_sub_64_bit_Syn_65nm__internal_rename.v,setup_failed,interface_extract_failed,0,60.064974545966834,interface,,"
+"
+GNN-RE,GNN-RE::Train_add_mul_sub_64_bit_Syn_65nm,Train_add_mul_sub_64_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_sub_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Train_add_mul_sub_64_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_extract_failed,0,59.91425091866404,interface,,"
+"
+GNN-RE,GNN-RE::Train_add_mul_sub_64_bit_Syn_65nm,Train_add_mul_sub_64_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_sub_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Train_add_mul_sub_64_bit_Syn_65nm__port_order_shuffle.v,setup_failed,interface_extract_failed,0,58.32827802980319,interface,,"
+"
+GNN-RE,GNN-RE::Train_add_mul_sub_64_bit_Syn_65nm,Train_add_mul_sub_64_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Train_add_mul_sub_64_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_sub_64_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,31.373128672596067,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Train_add_mul_sub_64_bit_Syn_65nm__assignment_rewrite.v:76950: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=119488
+"
+GNN-RE,GNN-RE::Validate_add_mul_sub_8_bit_Syn_65nm,Validate_add_mul_sub_8_bit_Syn_65nm,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Validate_add_mul_sub_8_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/internal_rename/Validate_add_mul_sub_8_bit_Syn_65nm__internal_rename.v,certified,abc_proved,1,4.052891575731337,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Validate_add_mul_sub_8_bit_Syn_65nm/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Validate_add_mul_sub_8_bit_Syn_65nm/internal_rename/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_sub_8_bit"":
+Result_mul[3]
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=11516
+"
+GNN-RE,GNN-RE::Validate_add_mul_sub_8_bit_Syn_65nm,Validate_add_mul_sub_8_bit_Syn_65nm,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Validate_add_mul_sub_8_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/pi_po_rename/Validate_add_mul_sub_8_bit_Syn_65nm__pi_po_rename.v,setup_failed,interface_name_mismatch,0,1.6086009042337537,interface,,
+GNN-RE,GNN-RE::Validate_add_mul_sub_8_bit_Syn_65nm,Validate_add_mul_sub_8_bit_Syn_65nm,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Validate_add_mul_sub_8_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/port_order_shuffle/Validate_add_mul_sub_8_bit_Syn_65nm__port_order_shuffle.v,certified,abc_proved,1,4.807497153989971,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Validate_add_mul_sub_8_bit_Syn_65nm/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/GNN-RE/Validate_add_mul_sub_8_bit_Syn_65nm/port_order_shuffle/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_sub_8_bit"":
+Result_mul[3]
+Warning: Constant-0 drivers added to 1 non-driven nets in network ""add_mul_sub_8_bit"":
+Result_mul[3]
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=11452
+"
+GNN-RE,GNN-RE::Validate_add_mul_sub_8_bit_Syn_65nm,Validate_add_mul_sub_8_bit_Syn_65nm,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/GNN-RE/Validate_add_mul_sub_8_bit_Syn_65nm__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Validate_add_mul_sub_8_bit_Syn_65nm__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.849883618298918,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/GNN-RE/assignment_rewrite/Validate_add_mul_sub_8_bit_Syn_65nm__assignment_rewrite.v:1853: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=14528
+"
+AppGNN,AppGNN::Train_add_mul_2_bit,Train_add_mul_2_bit,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_2_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Train_add_mul_2_bit__internal_rename.v,fail_unknown,not_equiv_or_failed,0,0.410485677421093,yosys_equiv,"ting OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 15 $equiv cells in equiv:
+  Of those cells 15 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: df5eb0b9a7, CPU: user 0.17s system 0.02s, MEM: 15.31 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 30% 24x opt_expr (0 sec), 23% 19x opt_clean (0 sec), ...
+","__MAXRSS_KB__=16092
+"
+AppGNN,AppGNN::Train_add_mul_2_bit,Train_add_mul_2_bit,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_2_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Train_add_mul_2_bit__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.17389696184545755,interface,,
+AppGNN,AppGNN::Train_add_mul_2_bit,Train_add_mul_2_bit,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_2_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Train_add_mul_2_bit__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,0.44343803357332945,yosys_equiv,"ting OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 25 $equiv cells in equiv:
+  Of those cells 25 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: cc86e9cf18, CPU: user 0.18s system 0.02s, MEM: 15.13 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 30% 23x opt_expr (0 sec), 22% 18x opt_clean (0 sec), ...
+","__MAXRSS_KB__=15932
+"
+AppGNN,AppGNN::Train_add_mul_2_bit,Train_add_mul_2_bit,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_2_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_2_bit__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.13067650608718395,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_2_bit__assignment_rewrite.v:107: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12004
+"
+AppGNN,AppGNN::Train_add_mul_combine_16_bit,Train_add_mul_combine_16_bit,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_combine_16_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Train_add_mul_combine_16_bit__internal_rename.v,certified,abc_proved,1,11.790496603120118,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_combine_16_bit/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_combine_16_bit/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=14804
+"
+AppGNN,AppGNN::Train_add_mul_combine_16_bit,Train_add_mul_combine_16_bit,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_combine_16_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Train_add_mul_combine_16_bit__pi_po_rename.v,setup_failed,interface_name_mismatch,0,3.723036307375878,interface,,
+AppGNN,AppGNN::Train_add_mul_combine_16_bit,Train_add_mul_combine_16_bit,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_combine_16_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Train_add_mul_combine_16_bit__port_order_shuffle.v,certified,abc_proved,1,11.194046254269779,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_combine_16_bit/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_combine_16_bit/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=14920
+"
+AppGNN,AppGNN::Train_add_mul_combine_16_bit,Train_add_mul_combine_16_bit,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_combine_16_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_combine_16_bit__assignment_rewrite.v,setup_failed,interface_extract_failed,0,2.2841568081639707,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_combine_16_bit__assignment_rewrite.v:6008: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=20260
+"
+AppGNN,AppGNN::Train_add_mul_comp_32_bit,Train_add_mul_comp_32_bit,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_comp_32_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Train_add_mul_comp_32_bit__internal_rename.v,fail_unknown,not_equiv_or_failed,0,48.49139648769051,yosys_equiv,"PT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 3541 $equiv cells in equiv:
+  Of those cells 3541 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 93500029f8, CPU: user 30.84s system 1.29s, MEM: 863.84 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 25% 19x opt_clean (8 sec), 25% 24x opt_expr (8 sec), ...
+","__MAXRSS_KB__=884712
+"
+AppGNN,AppGNN::Train_add_mul_comp_32_bit,Train_add_mul_comp_32_bit,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_comp_32_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Train_add_mul_comp_32_bit__pi_po_rename.v,setup_failed,interface_name_mismatch,0,14.85305309202522,interface,,
+AppGNN,AppGNN::Train_add_mul_comp_32_bit,Train_add_mul_comp_32_bit,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_comp_32_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Train_add_mul_comp_32_bit__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,47.916894981171936,yosys_equiv,"PT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 8973 $equiv cells in equiv:
+  Of those cells 8973 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: e1599aa582, CPU: user 29.34s system 1.10s, MEM: 875.42 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 25% 23x opt_expr (7 sec), 24% 18x opt_clean (7 sec), ...
+","__MAXRSS_KB__=896620
+"
+AppGNN,AppGNN::Train_add_mul_comp_32_bit,Train_add_mul_comp_32_bit,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_comp_32_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_comp_32_bit__assignment_rewrite.v,setup_failed,interface_extract_failed,0,7.445897279307246,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_comp_32_bit__assignment_rewrite.v:20971: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=41660
+"
+AppGNN,AppGNN::Train_add_mul_mix_16_bit,Train_add_mul_mix_16_bit,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_mix_16_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Train_add_mul_mix_16_bit__internal_rename.v,certified,abc_proved,1,12.545143899973482,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_mix_16_bit/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_mix_16_bit/internal_rename/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 23 non-driven nets in network ""add_mul_mix_16_bit"":
+Result_add[3], Result_add[11], Result_add[8], Result_add[7] ...
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=15608
+"
+AppGNN,AppGNN::Train_add_mul_mix_16_bit,Train_add_mul_mix_16_bit,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_mix_16_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Train_add_mul_mix_16_bit__pi_po_rename.v,setup_failed,interface_name_mismatch,0,5.021212397608906,interface,,
+AppGNN,AppGNN::Train_add_mul_mix_16_bit,Train_add_mul_mix_16_bit,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_mix_16_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Train_add_mul_mix_16_bit__port_order_shuffle.v,certified,abc_proved,1,11.163823619484901,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_mix_16_bit/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_mix_16_bit/port_order_shuffle/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 23 non-driven nets in network ""add_mul_mix_16_bit"":
+Result_add[3], Result_add[11], Result_add[8], Result_add[7] ...
+Warning: Constant-0 drivers added to 23 non-driven nets in network ""add_mul_mix_16_bit"":
+Result_add[3], Result_add[11], Result_add[8], Result_add[7] ...
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=15744
+"
+AppGNN,AppGNN::Train_add_mul_mix_16_bit,Train_add_mul_mix_16_bit,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_mix_16_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_mix_16_bit__assignment_rewrite.v,setup_failed,interface_extract_failed,0,2.7454028828069568,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_mix_16_bit__assignment_rewrite.v:6960: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=21420
+"
+AppGNN,AppGNN::Train_add_mul_sub_32_bit,Train_add_mul_sub_32_bit,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_sub_32_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Train_add_mul_sub_32_bit__internal_rename.v,certified,abc_proved,1,50.03849229682237,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_sub_32_bit/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_sub_32_bit/internal_rename/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 13 non-driven nets in network ""add_mul_sub_32_bit"":
+Result_mul[18], Result_mul[20], Result_mul[16], Result_mul[15] ...
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=28004
+"
+AppGNN,AppGNN::Train_add_mul_sub_32_bit,Train_add_mul_sub_32_bit,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_sub_32_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Train_add_mul_sub_32_bit__pi_po_rename.v,setup_failed,interface_name_mismatch,0,17.735569035168737,interface,,
+AppGNN,AppGNN::Train_add_mul_sub_32_bit,Train_add_mul_sub_32_bit,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_sub_32_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Train_add_mul_sub_32_bit__port_order_shuffle.v,certified,abc_proved,1,50.56356351496652,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_sub_32_bit/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_add_mul_sub_32_bit/port_order_shuffle/abc/query.blif"".
+
+Warning: Constant-0 drivers added to 13 non-driven nets in network ""add_mul_sub_32_bit"":
+Result_mul[18], Result_mul[20], Result_mul[16], Result_mul[15] ...
+Warning: Constant-0 drivers added to 13 non-driven nets in network ""add_mul_sub_32_bit"":
+Result_mul[18], Result_mul[20], Result_mul[16], Result_mul[15] ...
+Networks are equivalent after structural hashing.  Time =     0.01 sec
+","__MAXRSS_KB__=28156
+"
+AppGNN,AppGNN::Train_add_mul_sub_32_bit,Train_add_mul_sub_32_bit,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_add_mul_sub_32_bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_sub_32_bit__assignment_rewrite.v,setup_failed,interface_extract_failed,0,8.53576395707205,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_add_mul_sub_32_bit__assignment_rewrite.v:23425: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=44788
+"
+AppGNN,AppGNN::Train_adder_16bit_approxlevel_3,Train_adder_16bit_approxlevel_3,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_16bit_approxlevel_3__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Train_adder_16bit_approxlevel_3__internal_rename.v,certified,abc_proved,1,1.5429353648796678,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_16bit_approxlevel_3/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_16bit_approxlevel_3/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10408
+"
+AppGNN,AppGNN::Train_adder_16bit_approxlevel_3,Train_adder_16bit_approxlevel_3,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_16bit_approxlevel_3__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Train_adder_16bit_approxlevel_3__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.5563413784839213,interface,,
+AppGNN,AppGNN::Train_adder_16bit_approxlevel_3,Train_adder_16bit_approxlevel_3,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_16bit_approxlevel_3__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Train_adder_16bit_approxlevel_3__port_order_shuffle.v,certified,abc_proved,1,1.5986515115946531,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_16bit_approxlevel_3/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_16bit_approxlevel_3/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10352
+"
+AppGNN,AppGNN::Train_adder_16bit_approxlevel_3,Train_adder_16bit_approxlevel_3,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_16bit_approxlevel_3__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_adder_16bit_approxlevel_3__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.321794212795794,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_adder_16bit_approxlevel_3__assignment_rewrite.v:688: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12764
+"
+AppGNN,AppGNN::Train_adder_9bit_approxlevel_2,Train_adder_9bit_approxlevel_2,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_9bit_approxlevel_2__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Train_adder_9bit_approxlevel_2__internal_rename.v,certified,abc_proved,1,1.1101949629373848,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_9bit_approxlevel_2/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_9bit_approxlevel_2/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=9892
+"
+AppGNN,AppGNN::Train_adder_9bit_approxlevel_2,Train_adder_9bit_approxlevel_2,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_9bit_approxlevel_2__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Train_adder_9bit_approxlevel_2__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.3769150907173753,interface,,
+AppGNN,AppGNN::Train_adder_9bit_approxlevel_2,Train_adder_9bit_approxlevel_2,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_9bit_approxlevel_2__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Train_adder_9bit_approxlevel_2__port_order_shuffle.v,certified,abc_proved,1,1.0841663335449994,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_9bit_approxlevel_2/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_9bit_approxlevel_2/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10464
+"
+AppGNN,AppGNN::Train_adder_9bit_approxlevel_2,Train_adder_9bit_approxlevel_2,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_9bit_approxlevel_2__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_adder_9bit_approxlevel_2__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.22498436830937862,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_adder_9bit_approxlevel_2__assignment_rewrite.v:414: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12384
+"
+AppGNN,AppGNN::Train_adder_9bit_approxlevel_5,Train_adder_9bit_approxlevel_5,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_9bit_approxlevel_5__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Train_adder_9bit_approxlevel_5__internal_rename.v,certified,abc_proved,1,1.0860877996310592,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_9bit_approxlevel_5/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_9bit_approxlevel_5/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10340
+"
+AppGNN,AppGNN::Train_adder_9bit_approxlevel_5,Train_adder_9bit_approxlevel_5,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_9bit_approxlevel_5__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Train_adder_9bit_approxlevel_5__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.3744689663872123,interface,,
+AppGNN,AppGNN::Train_adder_9bit_approxlevel_5,Train_adder_9bit_approxlevel_5,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_9bit_approxlevel_5__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Train_adder_9bit_approxlevel_5__port_order_shuffle.v,certified,abc_proved,1,1.0945754158310592,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_9bit_approxlevel_5/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Train_adder_9bit_approxlevel_5/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10800
+"
+AppGNN,AppGNN::Train_adder_9bit_approxlevel_5,Train_adder_9bit_approxlevel_5,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Train_adder_9bit_approxlevel_5__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_adder_9bit_approxlevel_5__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.22970438888296485,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Train_adder_9bit_approxlevel_5__assignment_rewrite.v:414: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12380
+"
+AppGNN,AppGNN::Validate_adder_12bit_approxlevel_2,Validate_adder_12bit_approxlevel_2,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Validate_adder_12bit_approxlevel_2__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Validate_adder_12bit_approxlevel_2__internal_rename.v,certified,abc_proved,1,1.2823857977055013,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Validate_adder_12bit_approxlevel_2/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Validate_adder_12bit_approxlevel_2/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10552
+"
+AppGNN,AppGNN::Validate_adder_12bit_approxlevel_2,Validate_adder_12bit_approxlevel_2,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Validate_adder_12bit_approxlevel_2__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Validate_adder_12bit_approxlevel_2__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.4476200109347701,interface,,
+AppGNN,AppGNN::Validate_adder_12bit_approxlevel_2,Validate_adder_12bit_approxlevel_2,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Validate_adder_12bit_approxlevel_2__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Validate_adder_12bit_approxlevel_2__port_order_shuffle.v,certified,abc_proved,1,1.2738766707479954,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Validate_adder_12bit_approxlevel_2/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Validate_adder_12bit_approxlevel_2/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10644
+"
+AppGNN,AppGNN::Validate_adder_12bit_approxlevel_2,Validate_adder_12bit_approxlevel_2,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Validate_adder_12bit_approxlevel_2__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Validate_adder_12bit_approxlevel_2__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.265534401871264,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Validate_adder_12bit_approxlevel_2__assignment_rewrite.v:514: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12432
+"
+AppGNN,AppGNN::Validate_adder_9bit,Validate_adder_9bit,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Validate_adder_9bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/internal_rename/Validate_adder_9bit__internal_rename.v,certified,abc_proved,1,1.1100839781574905,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Validate_adder_9bit/internal_rename/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Validate_adder_9bit/internal_rename/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10124
+"
+AppGNN,AppGNN::Validate_adder_9bit,Validate_adder_9bit,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Validate_adder_9bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/pi_po_rename/Validate_adder_9bit__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.3578475317917764,interface,,
+AppGNN,AppGNN::Validate_adder_9bit,Validate_adder_9bit,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Validate_adder_9bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/port_order_shuffle/Validate_adder_9bit__port_order_shuffle.v,certified,abc_proved,1,1.0419823839329183,abc_cec,"ABC command line: ""cec /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Validate_adder_9bit/port_order_shuffle/abc/gold.blif /data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/ec_work/AppGNN/Validate_adder_9bit/port_order_shuffle/abc/query.blif"".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+","__MAXRSS_KB__=10336
+"
+AppGNN,AppGNN::Validate_adder_9bit,Validate_adder_9bit,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/AppGNN/Validate_adder_9bit__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Validate_adder_9bit__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.22926506027579308,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/AppGNN/assignment_rewrite/Validate_adder_9bit__assignment_rewrite.v:414: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=12308
+"
+TrojanSAINT,TrojanSAINT::rs232t1000,rs232t1000,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1000__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/rs232t1000__internal_rename.v,fail_unknown,not_equiv_or_failed,0,2.3993968926370144,yosys_equiv,"ng OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 158 $equiv cells in equiv:
+  Of those cells 158 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 6fe6847c82, CPU: user 1.43s system 0.07s, MEM: 55.84 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 25% 18x opt_clean (0 sec), 25% 23x opt_expr (0 sec), ...
+","__MAXRSS_KB__=57176
+"
+TrojanSAINT,TrojanSAINT::rs232t1000,rs232t1000,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1000__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/rs232t1000__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.8875234532169998,interface,,
+TrojanSAINT,TrojanSAINT::rs232t1000,rs232t1000,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1000__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/rs232t1000__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,2.4652807656675577,yosys_equiv,"ng OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 315 $equiv cells in equiv:
+  Of those cells 315 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 84a38319c9, CPU: user 1.51s system 0.05s, MEM: 55.92 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 26% 23x opt_expr (0 sec), 25% 18x opt_clean (0 sec), ...
+","__MAXRSS_KB__=57776
+"
+TrojanSAINT,TrojanSAINT::rs232t1000,rs232t1000,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1000__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/rs232t1000__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.4737842660397291,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/rs232t1000__assignment_rewrite.v:1339: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=13472
+"
+TrojanSAINT,TrojanSAINT::rs232t1200,rs232t1200,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1200__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/rs232t1200__internal_rename.v,fail_unknown,not_equiv_or_failed,0,2.415383063722402,yosys_equiv,"ng OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 157 $equiv cells in equiv:
+  Of those cells 157 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 5217d423f8, CPU: user 1.41s system 0.06s, MEM: 56.24 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 25% 23x opt_expr (0 sec), 25% 18x opt_clean (0 sec), ...
+","__MAXRSS_KB__=57824
+"
+TrojanSAINT,TrojanSAINT::rs232t1200,rs232t1200,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1200__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/rs232t1200__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.8783819996751845,interface,,
+TrojanSAINT,TrojanSAINT::rs232t1200,rs232t1200,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1200__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/rs232t1200__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,2.378343475982547,yosys_equiv,"ng OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 309 $equiv cells in equiv:
+  Of those cells 309 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 8cd140083d, CPU: user 1.39s system 0.06s, MEM: 56.33 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 25% 23x opt_expr (0 sec), 24% 18x opt_clean (0 sec), ...
+","__MAXRSS_KB__=57684
+"
+TrojanSAINT,TrojanSAINT::rs232t1200,rs232t1200,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1200__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/rs232t1200__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.4872879134491086,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/rs232t1200__assignment_rewrite.v:1362: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=13564
+"
+TrojanSAINT,TrojanSAINT::rs232t1300,rs232t1300,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/rs232t1300__internal_rename.v,fail_unknown,not_equiv_or_failed,0,1.8388991439715028,yosys_equiv,"ng OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 155 $equiv cells in equiv:
+  Of those cells 155 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: fbf1554c9e, CPU: user 0.92s system 0.04s, MEM: 54.76 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 24% 18x opt_clean (0 sec), 24% 23x opt_expr (0 sec), ...
+","__MAXRSS_KB__=56404
+"
+TrojanSAINT,TrojanSAINT::rs232t1300,rs232t1300,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/rs232t1300__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.8670841297134757,interface,,
+TrojanSAINT,TrojanSAINT::rs232t1300,rs232t1300,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/rs232t1300__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,2.51730589941144,yosys_equiv,"ng OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 304 $equiv cells in equiv:
+  Of those cells 304 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 92c161f224, CPU: user 1.50s system 0.05s, MEM: 54.90 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 26% 23x opt_expr (0 sec), 25% 18x opt_clean (0 sec), ...
+","__MAXRSS_KB__=56216
+"
+TrojanSAINT,TrojanSAINT::rs232t1300,rs232t1300,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/rs232t1300__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.48541495483368635,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/rs232t1300__assignment_rewrite.v:1316: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=13512
+"
+TrojanSAINT,TrojanSAINT::rs232t1500,rs232t1500,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1500__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/rs232t1500__internal_rename.v,fail_unknown,not_equiv_or_failed,0,2.3572831954807043,yosys_equiv,"ng OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 158 $equiv cells in equiv:
+  Of those cells 158 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 9168b7f795, CPU: user 1.37s system 0.06s, MEM: 55.91 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 25% 23x opt_expr (0 sec), 24% 18x opt_clean (0 sec), ...
+","__MAXRSS_KB__=57668
+"
+TrojanSAINT,TrojanSAINT::rs232t1500,rs232t1500,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1500__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/rs232t1500__pi_po_rename.v,setup_failed,interface_name_mismatch,0,0.8862201059237123,interface,,
+TrojanSAINT,TrojanSAINT::rs232t1500,rs232t1500,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1500__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/rs232t1500__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,2.307711160276085,yosys_equiv,"ng OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 315 $equiv cells in equiv:
+  Of those cells 315 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: eac92f1c98, CPU: user 1.45s system 0.06s, MEM: 56.18 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 25% 23x opt_expr (0 sec), 25% 18x opt_clean (0 sec), ...
+","__MAXRSS_KB__=57524
+"
+TrojanSAINT,TrojanSAINT::rs232t1500,rs232t1500,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/rs232t1500__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/rs232t1500__assignment_rewrite.v,setup_failed,interface_extract_failed,0,0.4958907626569271,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/rs232t1500__assignment_rewrite.v:1349: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=13384
+"
+TrojanSAINT,TrojanSAINT::s15850t100,s15850t100,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s15850t100__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/s15850t100__internal_rename.v,fail_unknown,not_equiv_or_failed,0,20.500404097139835,yosys_equiv,"PT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 1664 $equiv cells in equiv:
+  Of those cells 1664 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 4a160bc67d, CPU: user 13.10s system 0.61s, MEM: 431.38 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 28% 18x opt_clean (3 sec), 23% 23x opt_expr (3 sec), ...
+","__MAXRSS_KB__=442016
+"
+TrojanSAINT,TrojanSAINT::s15850t100,s15850t100,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s15850t100__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/s15850t100__pi_po_rename.v,setup_failed,interface_name_mismatch,0,7.028584347572178,interface,,
+TrojanSAINT,TrojanSAINT::s15850t100,s15850t100,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s15850t100__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/s15850t100__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,19.865145770832896,yosys_equiv,"PT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 3258 $equiv cells in equiv:
+  Of those cells 3258 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: c9f1d38026, CPU: user 12.66s system 0.29s, MEM: 432.75 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 28% 18x opt_clean (3 sec), 22% 23x opt_expr (2 sec), ...
+","__MAXRSS_KB__=443136
+"
+TrojanSAINT,TrojanSAINT::s15850t100,s15850t100,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s15850t100__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s15850t100__assignment_rewrite.v,setup_failed,interface_extract_failed,0,3.7216114490292966,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s15850t100__assignment_rewrite.v:12606: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=27160
+"
+TrojanSAINT,TrojanSAINT::s35932t200,s35932t200,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s35932t200__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/s35932t200__internal_rename.v,fail_unknown,not_equiv_or_failed,0,46.544853730127215,yosys_equiv,"T_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 3918 $equiv cells in equiv:
+  Of those cells 3918 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: d2f4284cb1, CPU: user 31.48s system 0.66s, MEM: 1019.68 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 30% 18x opt_clean (9 sec), 22% 23x opt_expr (6 sec), ...
+","__MAXRSS_KB__=1044148
+"
+TrojanSAINT,TrojanSAINT::s35932t200,s35932t200,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s35932t200__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/s35932t200__pi_po_rename.v,setup_failed,interface_name_mismatch,0,16.068618135526776,interface,,
+TrojanSAINT,TrojanSAINT::s35932t200,s35932t200,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s35932t200__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/s35932t200__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,49.38355839764699,yosys_equiv,"_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 6523 $equiv cells in equiv:
+  Of those cells 6523 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: f307d45c8c, CPU: user 32.75s system 0.82s, MEM: 1023.55 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 33% 18x opt_clean (10 sec), 22% 23x opt_expr (7 sec), ...
+","__MAXRSS_KB__=1048120
+"
+TrojanSAINT,TrojanSAINT::s35932t200,s35932t200,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s35932t200__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s35932t200__assignment_rewrite.v,setup_failed,interface_extract_failed,0,7.87184235593304,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s35932t200__assignment_rewrite.v:31484: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=51036
+"
+TrojanSAINT,TrojanSAINT::s35932t300,s35932t300,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s35932t300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/s35932t300__internal_rename.v,fail_unknown,not_equiv_or_failed,0,48.202883194200695,yosys_equiv,"T_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 3907 $equiv cells in equiv:
+  Of those cells 3907 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 9dc852b4c8, CPU: user 31.08s system 1.25s, MEM: 1018.11 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 31% 18x opt_clean (9 sec), 19% 23x opt_expr (6 sec), ...
+","__MAXRSS_KB__=1042548
+"
+TrojanSAINT,TrojanSAINT::s35932t300,s35932t300,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s35932t300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/s35932t300__pi_po_rename.v,setup_failed,interface_name_mismatch,0,13.22038218099624,interface,,
+TrojanSAINT,TrojanSAINT::s35932t300,s35932t300,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s35932t300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/s35932t300__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,46.686668703798205,yosys_equiv,"T_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 6497 $equiv cells in equiv:
+  Of those cells 6497 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: bae713825c, CPU: user 30.13s system 1.23s, MEM: 1022.83 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 30% 18x opt_clean (9 sec), 20% 23x opt_expr (6 sec), ...
+","__MAXRSS_KB__=1047380
+"
+TrojanSAINT,TrojanSAINT::s35932t300,s35932t300,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s35932t300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s35932t300__assignment_rewrite.v,setup_failed,interface_extract_failed,0,7.042353583499789,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s35932t300__assignment_rewrite.v:31417: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=50768
+"
+TrojanSAINT,TrojanSAINT::s38417t100,s38417t100,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s38417t100__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/s38417t100__internal_rename.v,fail_unknown,not_equiv_or_failed,0,34.88643121114001,yosys_equiv,"MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 1794 $equiv cells in equiv:
+  Of those cells 1794 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 049a2c9b6f, CPU: user 21.58s system 0.78s, MEM: 916.26 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 31% 18x opt_clean (6 sec), 21% 4x read_verilog (4 sec), ...
+","__MAXRSS_KB__=938248
+"
+TrojanSAINT,TrojanSAINT::s38417t100,s38417t100,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s38417t100__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/s38417t100__pi_po_rename.v,setup_failed,interface_name_mismatch,0,11.184281709138304,interface,,
+TrojanSAINT,TrojanSAINT::s38417t100,s38417t100,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s38417t100__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/s38417t100__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,35.81303009670228,yosys_equiv,"MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 4289 $equiv cells in equiv:
+  Of those cells 4289 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 4199de1b90, CPU: user 23.25s system 0.80s, MEM: 919.84 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 31% 18x opt_clean (7 sec), 19% 4x read_verilog (4 sec), ...
+","__MAXRSS_KB__=941912
+"
+TrojanSAINT,TrojanSAINT::s38417t100,s38417t100,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s38417t100__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s38417t100__assignment_rewrite.v,setup_failed,interface_extract_failed,0,5.351997428573668,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s38417t100__assignment_rewrite.v:29402: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=49688
+"
+TrojanSAINT,TrojanSAINT::s38417t300,s38417t300,internal_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s38417t300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/internal_rename/s38417t300__internal_rename.v,fail_unknown,not_equiv_or_failed,0,33.95030327793211,yosys_equiv,"PT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 1794 $equiv cells in equiv:
+  Of those cells 1794 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 39441dc84d, CPU: user 20.59s system 0.57s, MEM: 915.46 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 33% 18x opt_clean (6 sec), 18% 23x opt_expr (3 sec), ...
+","__MAXRSS_KB__=937428
+"
+TrojanSAINT,TrojanSAINT::s38417t300,s38417t300,pi_po_rename,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s38417t300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/pi_po_rename/s38417t300__pi_po_rename.v,setup_failed,interface_name_mismatch,0,13.299314092844725,interface,,
+TrojanSAINT,TrojanSAINT::s38417t300,s38417t300,port_order_shuffle,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s38417t300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/port_order_shuffle/s38417t300__port_order_shuffle.v,fail_unknown,not_equiv_or_failed,0,41.707163928076625,yosys_equiv,"PT_MERGE pass (detect identical cells).
+Finding identical cells in module `\equiv'.
+Removed a total of 0 cells.
+
+22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \equiv..
+
+22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module equiv.
+
+22.9. Finished OPT passes. (There is nothing left to do.)
+
+23. Executing EQUIV_SIMPLE pass.
+Proved 0 previously unproven $equiv cells.
+
+24. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+Proved 0 previously unproven $equiv cells.
+
+25. Executing EQUIV_STATUS pass.
+Found 4289 $equiv cells in equiv:
+  Of those cells 4289 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 5af8d1f606, CPU: user 26.78s system 1.34s, MEM: 918.84 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 32% 18x opt_clean (8 sec), 17% 23x opt_expr (4 sec), ...
+","__MAXRSS_KB__=940896
+"
+TrojanSAINT,TrojanSAINT::s38417t300,s38417t300,assignment_rewrite,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/normalized_gallery/TrojanSAINT/s38417t300__norm.v,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s38417t300__assignment_rewrite.v,setup_failed,interface_extract_failed,0,6.85237666266039,interface,,"
+/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_practical_robustness_v2/perturbed_queries/TrojanSAINT/assignment_rewrite/s38417t300__assignment_rewrite.v:29366: ERROR: syntax error, unexpected TOK_ASSIGN
+Command exited with non-zero status 1
+__MAXRSS_KB__=48716
+"

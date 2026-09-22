@@ -1,0 +1,11 @@
+pipeline,status,reason
+GNN4IP,ok,
+AppGNN,ok,
+TrojanSAINT,ok,
+DeepGate,ok,
+DeepGate2,ok,
+DeepGate3,ok,
+FGNN2,ok,
+NetlistGNN,ok,
+PolarGate,ok,
+GNN-RE,ok,

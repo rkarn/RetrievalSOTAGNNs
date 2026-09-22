@@ -1,0 +1,27 @@
+\begin{table}[t]
+    \centering
+    \caption{STaR inference cost over all evaluated pipelines.
+    Runtime is mean wall-clock ranking time per held-out query over the
+    sampled original-gallery set.}
+    \label{tab:star_cost_only}
+    \scriptsize
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.05}
+    \begin{tabular}{@{}lrrc@{}}
+        \toprule
+        \textbf{Pipeline} & \textbf{Gallery} & \textbf{Queries} & \textbf{Time/query (s)} \\
+        \midrule
+        GNN-RE & 20 & 6 & 6.04e-06 \\
+        GNN4IP & 20 & 6 & 1.07e-05 \\
+        AppGNN & 9 & 6 & 9.56e-06 \\
+        TrojanSAINT & 20 & 6 & 1.04e-05 \\
+        DeepGate & 17 & 6 & 6.90e-06 \\
+        DeepGate2 & 17 & 6 & 1.25e-05 \\
+        DeepGate3 & 20 & 6 & 6.71e-06 \\
+        FGNN2 & 4 & 6 & 1.85e-05 \\
+        NetlistGNN & 9 & 6 & 1.73e-05 \\
+        PolarGate & 17 & 6 & 9.50e-06 \\
+        \bottomrule
+    \end{tabular}
+    \vspace{-8pt}
+\end{table}

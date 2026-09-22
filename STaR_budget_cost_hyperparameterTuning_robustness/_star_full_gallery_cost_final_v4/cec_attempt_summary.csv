@@ -1,0 +1,9 @@
+pipeline,complete,reason
+DeepGate2,False,
+DeepGate,False,
+FGNN2,False,
+NetlistGNN,True,
+PolarGate,False,normalization/preflight did not complete
+AppGNN,False,normalization/preflight did not complete
+TrojanSAINT,False,normalization/preflight did not complete
+GNN-RE,False,normalization/preflight did not complete

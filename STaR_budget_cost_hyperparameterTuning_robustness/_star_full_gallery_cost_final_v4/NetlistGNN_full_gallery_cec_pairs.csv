@@ -1,0 +1,638 @@
+cache_key,formal_corpus,reported_pipeline,query_task,query_source,candidate_source,is_true_source,status,cec_sec,returncode,log_tail
+c48daf99f771edae9d7e8c05e7eaddaede4d2e41,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00000,0,not_equivalent,0.10715488344430923,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00000_7cc0145f35980484ef68.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+780124647d1e19a2ad9ed451df92f724a9b437c7,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00001,0,not_equivalent,0.09402928221970797,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00001_f4cb0561c6ab540d9e1b.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+9e16306355ef46d6340270692158784c01fbcd27,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00002,0,not_equivalent,0.08666694303974509,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00002_95dc27a1eb6281a50cd5.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+8e5b7be63f65c7a3e9238d61691a245914e0c203,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00003,0,not_equivalent,0.11905153607949615,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00003_d239926a702408fa7efb.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=1
+
+"
+207f392f8bd261b1b2a68eae4929a5c09acc23f2,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00004,0,not_equivalent,0.1258368408307433,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00004_7cc5cb1d218cdfdd2411.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+7e8baa422cce971569731467b83ff11013c35d16,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00005,0,not_equivalent,0.06957697914913297,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00005_e2366238af1c04b8d0ff.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+6f606874eec8edde0de57c4c5b4029bfa044a5cf,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00006,0,not_equivalent,0.09746807534247637,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00006_be5cbb6f6b5c5d66e8c3.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+d7a77f246d0038e44d238069805720284a2d0264,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00007,0,not_equivalent,0.10567155992612243,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00007_35cffb600c58541b8f33.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+442cf1cd887c7174acadd0457f5dbcd1817dd4af,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00008,0,not_equivalent,0.10667295474559069,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00008_f93f457cbc2b25932cff.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+0a0aca9148c6cd032d315cd4b0a023a7f2529223,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00009,0,not_equivalent,0.07657126430422068,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00009_613fd8ec449e882adc5c.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+f8145e044c880bdf503ae67e8984b541009042cd,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00010,0,not_equivalent,0.11550632398575544,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00010_23f45f6688799469eace.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+fc92a30436d85728a07d1cf3fa425d96cc2aaca5,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00011,0,not_equivalent,0.09646432707086205,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00011_fe9d50e4ef3fd9ae3486.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+9a80bdf618bca7eadd0620e9a7e2369a9aa2f566,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00012,0,not_equivalent,0.12407462857663631,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00012_7f8f7a718ac174b78179.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+c519fbee012046c4a07e0bca0a4c68f5723fef4c,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00013,0,not_equivalent,0.09111579693853855,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00013_e37068ec835abae3998e.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+258330599cf4d67686b7e74974632413bb591aa7,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00014,0,not_equivalent,0.10064238589257002,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00014_f7109825ed16b823ab09.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=1
+
+"
+94d007999c96f0aa11bccf9837d6a2bafc340abb,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00015,0,not_equivalent,0.09732238436117768,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00015_a6e248f3a3b1f330db37.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.01 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+1304972cc476c4564b6b01d3085c4601d7e22bcb,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00016,0,not_equivalent,0.12315106904134154,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00016_01a6aa34c301dd7e642f.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=1 in[3]=0 in[1]=1
+
+"
+635c30160592f156decaa83c0bd72b1a2e497b46,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00017,0,not_equivalent,0.13010228285565972,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00017_0b240916f535906dbbfb.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+f27635a06ca8059f0758bead85c673f378251687,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00018,0,not_equivalent,0.12179059581831098,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00018_3c2e228eeb55ab5de0a7.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+8b659e1b85f1ecc71c497fb5b54705162a147eac,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00019,0,not_equivalent,0.10583873186260462,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00019_407b65ac50621f16e229.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+2161a8fbc41955f79915bd163bfa38048944a1eb,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00020,0,not_equivalent,0.0852958899922669,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00020_4a9657971cc6300689b5.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+625d3244efa2ee980add2daec73d5d3c611522fa,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00021,0,not_equivalent,0.12375516491010785,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00021_be79b36384c79ba055cc.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+33940d04590d3978a4c3519cc670e81feb9b779e,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00022,0,not_equivalent,0.08170326892286539,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00022_07ff1101c6b29a2602f8.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+54e6deae9eedee2c5daf9b35c7688c06d9e128e5,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00023,0,not_equivalent,0.07704476499930024,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00023_11b2b788676cc1d299ab.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+cf776f73a3ead6b6bf25ee1701d3a2c63f6fbadd,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00024,0,not_equivalent,0.1050330619327724,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00024_895826dc87d86caa9352.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+edba023ecc2eeb2bf0bcdfc0acb571a3b8c3337b,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00025,0,not_equivalent,0.13138855760917068,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00025_f3b097250d6b3ad7dbc2.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+426ef931a9dfd17623acf60e38c9a3fa49375faa,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00026,0,not_equivalent,0.10468670725822449,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00026_76ed8359f58e2911f89b.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+1f20454e1552adc91b269bd596d01507aeda1960,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00027,0,not_equivalent,0.09605675796046853,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00027_31e804df4c88598505f0.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+25ce6c13f18003bfaa0264a976c5d58dbae25aca,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00028,0,not_equivalent,0.08146650902926922,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00028_2f0ddd98c3516ee8ffef.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+1f7c1ab15257e1b116adce0940851fbbbdac8d95,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00029,0,not_equivalent,0.1210007849149406,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00029_c1728c027508085b4881.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=1
+
+"
+43499a6a2aa3b82190ca11d24852c3bbdfcf992b,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00030,0,not_equivalent,0.11912313895300031,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00030_95e1ee94ad7e3ad0cd71.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+290ff5b991cc2e04970d5dc14a025e62b3d569cb,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00031,0,not_equivalent,0.09904658468440175,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00031_fbe124299ec350f9d82a.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+d1e155a7ab396d5c45992561323498d7de01dace,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00032,0,not_equivalent,0.12938387459143996,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00032_cadf108deae43a8a348e.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+28b670ffc19b50f4f53d627a5c5551a9f2ffaa01,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00033,0,not_equivalent,0.13732150616124272,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00033_e1e44d171eae4e944fd5.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=1
+
+"
+c1a755ef5d94b2df799e2780cd20b39471b8da16,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00034,0,not_equivalent,0.07685125526040792,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00034_e7ec4538462b1917d406.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+326e38d9c844eb588ab6748a25f4de507af1f453,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00035,0,not_equivalent,0.11624023085460067,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00035_a14191ea233fcfd371ad.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+6dd81fcc8f3108d16dd253eae33774765807bb6a,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00036,0,not_equivalent,0.0736822341568768,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00036_d873144a9c7b4dc348fb.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+4d7833246c95e6c41517177fb36f74b530006751,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00037,0,not_equivalent,0.0930861160159111,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00037_fa84af4384e6471561b5.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+ba3e8f49d9d15171e7cd779ec0b193a3d9450a8a,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00038,0,not_equivalent,0.15303201088681817,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00038_8bbce17af98b8b50ed81.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.05 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=1
+
+"
+831c3b5914824fa70ed2e1de64dcff5847eedcd0,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00039,0,not_equivalent,0.11976514430716634,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00039_6ae1aef7b318c2a04c5e.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+161e1bf3ba29afd31389bf025e309007dce38424,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00040,0,not_equivalent,0.10671756789088249,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00040_d7153c1874c9e3f43181.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+d679842e0389afea85bf6ada83446633732e4d11,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00041,0,not_equivalent,0.10315537499263883,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00041_61407194dd5ba6cba239.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+a051b92c950852dea1db050241b1c9113e81dde4,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00042,0,not_equivalent,0.07299331063404679,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00042_dac90bedb3d89f081799.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+e3ed04bdc886bf708aee50eeaf0ee59551beb0cf,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00043,0,not_equivalent,0.10874630697071552,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00043_f2f50844d997a988bfb9.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+03c5c9f2f4ea3a11cd34a07d2d954ef1e856d742,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00044,0,not_equivalent,0.11127776000648737,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00044_f37079fa4763af6e1a4f.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.04 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=1 in[1]=0
+
+"
+2eff2d8a3701387f89ae9dcf5b45a8451e1a67db,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00045,0,not_equivalent,0.12971444055438042,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00045_9ba1803d683722615802.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=1 in[3]=0 in[1]=1
+
+"
+36262398f170f7af8f0b1268d062c0d629155071,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00046,0,not_equivalent,0.12614376191049814,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00046_8cf4e1ab3a1da9065d06.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+9aa10590adbd03fcac764968c1c88e9ea0765f58,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00047,0,not_equivalent,0.11378203285858035,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00047_293aa2397ac5e2395b09.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+3739039a870e59b19e8fa50bf6711e6e768a730f,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00048,0,not_equivalent,0.12541828118264675,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00048_3234083064317861c75d.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+d0918018b13c627bfec5eb78a001b4b32587a925,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00049,0,not_equivalent,0.1238849158398807,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00049_92b9d8ca8469b7edbd5f.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=1
+
+"
+dec6ef2946e7f713a449bd3a058b800ecaf44a3e,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00050,0,not_equivalent,0.07270563533529639,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00050_37746efa9f958d5bfc5c.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+f92043744970c7dae7796e9fad6834253a55c9ac,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00051,0,not_equivalent,0.10387801099568605,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00051_f9415b4633c78f06f0d0.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+8a34a963b01e5cb63a7ece32009b1d72b93eefbc,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00052,0,not_equivalent,0.10648845229297876,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00052_c3e58e9e68e868dbaeff.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+112a39536e3c5daff9907e5509515e186393a2dc,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00053,0,not_equivalent,0.12854568473994732,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00053_e1d46c2c1253d4cfdc20.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+e5c35b13e2a9e678c9013410e49c1b14640ddbb5,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00054,0,not_equivalent,0.12415762385353446,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00054_a5141cdf1da41f814b82.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+514a8ae5e185fff27559e33cccde92638343042e,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00055,0,not_equivalent,0.12309127813205123,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00055_f44b48b821477e7af303.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+9f894b1d7df649334f07cfab6d22717c56dcde44,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00056,0,not_equivalent,0.1067953142337501,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00056_ff43159d23ad9f4f0e7f.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=1 in[2]=0 in[3]=1 in[1]=1
+
+"
+0e9bbf39cbce5f21f354511c58334584c1bd010b,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00057,0,not_equivalent,0.12306496873497963,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00057_eb7d9e386a46e60475d6.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=1
+
+"
+e47f0c71568f16fd9531ba19f6c849b8e7ac0edf,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00058,0,not_equivalent,0.10518377181142569,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00058_4f639c53769d86772506.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.01 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+44babf3f46c2c34a4fe779f66214634a1a93da84,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00059,0,not_equivalent,0.10551527980715036,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00059_09a0bc7c7460b7546f06.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.01 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+159414f332203127c02ea78ce21a7e69b810e79a,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00060,0,not_equivalent,0.10997541528195143,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00060_2a1a2d178f1715e3fe2b.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=1 in[3]=0 in[1]=0
+
+"
+7568f7cf009c868c4213765711398959949acd2c,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00061,0,not_equivalent,0.10390878794714808,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00061_d00bb71fd36320592f76.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+b982569043fecd65bcecfb2e4f489580c1c23f34,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00062,1,equivalent,0.1015936378389597,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_ce6e7495a27e91197244.aig"""".
+
+Networks are equivalent after structural hashing.  Time =     0.00 sec
+
+"
+558a5f4567f47dd8193a2cfc28f5d74fe817f52b,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00063,0,not_equivalent,0.14119407813996077,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00063_ccff1340b90f0c4c7f3e.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=1
+
+"
+d59b2f32e2e40c05eef7f299a3b67243cb9ee3f6,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00064,0,not_equivalent,0.10268804617226124,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00064_ed260abdcede9df69689.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+ecf906292194871741c48e284b6e7c8b9a53be62,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00065,0,not_equivalent,0.10202223574742675,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00065_3c3b93541a674be71a94.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+cf1078e81861118dc4ac25fd312b9d004aa9a9a1,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00066,0,not_equivalent,0.10848939884454012,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00066_1576e0ab88bf40e9899c.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+f0c2dc8efeade0153c836e02e00eb6b8bbf8bd09,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00067,0,not_equivalent,0.06923013413324952,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00067_ed66abe78584db5038db.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+891ceb5eef70a8697392bb2b042b3b037bb1c59a,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00068,0,not_equivalent,0.08387461304664612,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00068_d0f0112055e982251900.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+f7d9d170f636c2025012fca831770a6f1ae1d8f8,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00069,0,not_equivalent,0.12554968614131212,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00069_6b2a528a39358f403eb8.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+08b99fb0788b778b5f671eadb7dc28fd0fd60203,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00070,0,not_equivalent,0.0989222633652389,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00070_fe117c32d5761b05ad6d.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+f49b481ca441ba046bda43cbe584d40469722ff4,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00071,0,not_equivalent,0.1269097989425063,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00071_799d3eef6b42a4cf5491.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+1d50f293e05a43d4e6c7617ecf715d70daad6bc0,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00072,0,not_equivalent,0.10622698534280062,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00072_0e0c4ef0df62033f3b71.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+87b29ecda5a92ce4d4f48d80140564ff86066bc9,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00073,0,not_equivalent,0.10455375863239169,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00073_fa8b94cd98c1ae656966.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+24e3c1d4ad0b1fd2383b88d52b649a04b9847ac6,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00074,0,not_equivalent,0.12495153211057186,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00074_a6d0098c8082a04fa3cd.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=0
+
+"
+e5cb8160fbb6d1b98d078872951463ef3c9f92df,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00075,0,not_equivalent,0.09525849996134639,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00075_146a999a1e94c76fc464.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.02 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=1 in[2]=0 in[3]=0 in[1]=1
+
+"
+9c2f3b75b47ff79113663d773b9118e5ab33256d,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00076,0,not_equivalent,0.10630457010120153,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00076_26774a953dd0a4cfd2a3.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.01 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+6b8d738e4f0a164081fb15f8fde38c25f35b6b08,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00077,0,not_equivalent,0.09768205415457487,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00077_468c27b752a59919c692.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+017c6972d96d0430dc1f0567ee9c0b5ffe33cdb1,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00078,0,not_equivalent,0.10661106137558818,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00078_2e5cc38139408683f7d9.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"
+6d8423950f4c911e40d9355ada46dc1e9c9223e9,NetlistGNN,NetlistGNN,AOXN,superblue19iter0900part00062,superblue19iter0900part00079,0,not_equivalent,0.13311802921816707,0,"ABC command line: ""cec ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00062_788e81eb23ff9200a33a.aig"" ""/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/_star_full_gallery_cost_final_v4/normalized_aig/NetlistGNN/superblue19__iter_0900__part_00079_b564bb165a2eae546f7d.aig"""".
+
+Networks are NOT EQUIVALENT.  Time =     0.03 sec
+Verification failed for at least 1 outputs:  out
+Output out: Value in Network1 = 1. Value in Network2 = 0.
+Input pattern:  in[0]=0 in[2]=0 in[3]=0 in[1]=0
+
+"

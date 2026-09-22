@@ -1,0 +1,33 @@
+\begin{table}[t]
+    \centering
+    \caption{Practical robustness under naming and assignment perturbations.
+    Perturbed netlists are used as queries and original normalized circuits
+    as the gallery. STaR retrieval uses a name-insensitive structural
+    descriptor extracted after Yosys normalization with inferred leaf-cell
+    models. EC-auto denotes out-of-the-box Yosys/ABC equivalence setup
+    without manually supplied PI/PO correspondence. EC fail/unknown includes
+    interface mismatch, setup failure, timeout, and unknown proof outcomes.}
+    \label{tab:practical_name_robustness}
+    \scriptsize
+    \setlength{\tabcolsep}{2.8pt}
+    \renewcommand{\arraystretch}{1.05}
+    \resizebox{\columnwidth}{!}{%
+    \begin{tabular}{@{}lrrrrrr@{}}
+        \toprule
+        \textbf{Perturbation} &
+        \textbf{N} &
+        \textbf{R@1} &
+        \textbf{R@10} &
+        \textbf{MRR} &
+        \textbf{EC-auto cert.} &
+        \textbf{EC fail/unk.} \\
+        \midrule
+        Internal rename & 29 & 1.000 & 1.000 & 1.000 & 0.586 & 0.414 \\
+        PI/PO rename & 29 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+        Port-order shuffle & 29 & 0.966 & 1.000 & 0.983 & 0.586 & 0.414 \\
+        Assignment rewrite & 29 & 0.034 & 0.345 & 0.144 & 0.000 & 1.000 \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table}

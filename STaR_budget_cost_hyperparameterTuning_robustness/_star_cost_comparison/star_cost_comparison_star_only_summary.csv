@@ -1,0 +1,11 @@
+pipeline,method,gallery_size,num_queries,checks_per_query,mean_time_per_query_s,median_time_per_query_s,peak_mem_gb,timeouts,failed_checks,notes
+GNN-RE,STaR ranking,20,6,1 rank over 20,6.040793636606799e-06,5.510170012712479e-06,0.635467529296875,0,0,matrix=artifact:graph_emb
+GNN4IP,STaR ranking,20,6,1 rank over 20,1.0662988966537846e-05,1.0814983397722244e-05,0.8239288330078125,0,0,matrix=fallback:computed
+AppGNN,STaR ranking,9,6,1 rank over 9,9.562631344629658e-06,9.217299520969391e-06,0.8239288330078125,0,0,matrix=artifact:x
+TrojanSAINT,STaR ranking,20,6,1 rank over 20,1.0435363381273217e-05,9.65828076004982e-06,0.8239288330078125,0,0,matrix=artifact:x
+DeepGate,STaR ranking,17,6,1 rank over 17,6.902398955490854e-06,6.682705134153366e-06,0.8239288330078125,0,0,matrix=artifact:x
+DeepGate2,STaR ranking,17,6,1 rank over 17,1.2500912675427066e-05,9.076669812202454e-06,0.8239288330078125,0,0,matrix=artifact:x
+DeepGate3,STaR ranking,20,6,1 rank over 20,6.710518048041397e-06,6.422167643904686e-06,0.8239288330078125,0,0,matrix=artifact:x
+FGNN2,STaR ranking,4,6,1 rank over 4,1.8526238596273793e-05,1.616496592760086e-05,2.498607635498047,0,0,matrix=artifact:x
+NetlistGNN,STaR ranking,9,6,1 rank over 9,1.730290241539478e-05,1.4592427760362625e-05,2.498607635498047,0,0,matrix=artifact:pin_attr
+PolarGate,STaR ranking,17,6,1 rank over 17,9.50287924044662e-06,9.066890925168991e-06,2.498607635498047,0,0,matrix=artifact:x

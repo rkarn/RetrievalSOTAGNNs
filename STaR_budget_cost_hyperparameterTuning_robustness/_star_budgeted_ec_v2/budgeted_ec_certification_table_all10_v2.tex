@@ -1,0 +1,68 @@
+\begin{table*}[t]
+    \centering
+    \caption{Budgeted certification accuracy for all evaluated pipelines.
+    Certified@\(B\) is the fraction of sampled held-out queries for which
+    the correct original source is formally verified within a per-query
+    budget \(B\). STaR Recall@\(K\) reports shortlist coverage before
+    formal checking and is not itself a proof of equivalence. Formal
+    checking uses ABC CEC on Yosys-normalized BLIFs with Yosys
+    equivalence as fallback.}
+    \label{tab:budgeted_ec_accuracy_all10}
+    \scriptsize
+    \setlength{\tabcolsep}{2.6pt}
+    \renewcommand{\arraystretch}{1.05}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}lrrrrrr@{}}
+        \toprule
+        \textbf{Pipeline} &
+        \(\boldsymbol{B}\) &
+        \textbf{R@5} &
+        \textbf{R@10} &
+        \textbf{Exh. Cert.} &
+        \textbf{STaR+EC@5} &
+        \textbf{STaR+EC@10} \\
+        \midrule
+        GNN-RE & 30 & 0.833 & 0.833 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.833 & 0.833 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.833 & 0.833 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        GNN4IP & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        AppGNN & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        TrojanSAINT & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        DeepGate & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        DeepGate2 & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        DeepGate3 & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        FGNN2 & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        NetlistGNN & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \midrule
+        PolarGate & 30 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 60 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+         & 120 & 0.500 & 1.000 & 0.000 & 0.000 & 0.000 \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table*}

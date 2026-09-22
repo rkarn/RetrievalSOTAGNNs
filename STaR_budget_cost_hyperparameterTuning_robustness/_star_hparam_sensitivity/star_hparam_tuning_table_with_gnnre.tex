@@ -1,0 +1,33 @@
+\begin{table*}[t]
+    \centering
+    \caption{STaR hyperparameter-selection grid and measured sensitivity over all ten evaluated pipelines.
+    Each parameter is varied over the listed grid while the others are held
+    at the default setting; the selected value maximizes validation MRR on
+    \texttt{LUT6}, with validation Recall@1 used as the tie-breaker. The
+    \emph{Observed effect} column reports the validation-MRR range across the
+    grid and the held-out aggregate change from the default to the
+    validation-selected setting. Held-out transformations
+    \texttt{AOXN}, \texttt{Lib-A}, and \texttt{LUT4} are used only for final
+    reporting, not for selection.}
+    \label{tab:star_hparams}
+    \scriptsize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.08}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}p{0.16\textwidth}p{0.18\textwidth}p{0.16\textwidth}p{0.42\textwidth}@{}}
+        \toprule
+        \textbf{Parameter} &
+        \textbf{Search grid} &
+        \textbf{Selected value} &
+        \textbf{Observed effect} \\
+        \midrule
+        \(\lambda_{\mathrm{ret}}\) & \(\{0.5,1.0,2.0\}\) & 2 & Val. MRR 0.149--0.152; held-out \(\Delta\)MRR +0.009, \(\Delta\)R@1 +0.010 over default \\
+        \(\lambda_{\mathrm{proto}}\) & \(\{0,0.05,0.10,0.20\}\) & 0.2 & Val. MRR 0.149--0.149; held-out \(\Delta\)MRR -0.001, \(\Delta\)R@1 +0.000 over default \\
+        \(\lambda_{\mathrm{native}}\) & \(\{0,0.10,0.25,0.50,1.0\}\) & 0 & Val. MRR 0.144--0.158; held-out \(\Delta\)MRR -0.004, \(\Delta\)R@1 -0.005 over default \\
+        Temperature \(\tau\) & \(\{0.05,0.07,0.10,0.20\}\) & 0.05 & Val. MRR 0.137--0.167; held-out \(\Delta\)MRR -0.002, \(\Delta\)R@1 -0.007 over default \\
+        Score fusion & \(\{0,0.25,0.50,0.75,1.0\}\) & 0.5 & Val. MRR 0.114--0.149; held-out \(\Delta\)MRR +0.000, \(\Delta\)R@1 +0.000 over default \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table*}

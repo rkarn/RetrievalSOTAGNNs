@@ -28,22 +28,22 @@ The repository supports reproduction and STaR adaptation for the following circu
 Each work has a dedicated training notebook of the form:
 
 ```text
-Resynthesis_training_<WORK>.ipynb
+Resynthesis_training/Resynthesis_training_<WORK>.ipynb
 ```
 
 Examples:
 
 ```text
-Resynthesis_training_GNN-RE.ipynb
-Resynthesis_training_GNN4IP.ipynb
-Resynthesis_training_AppGNN.ipynb
-Resynthesis_training_TrojanSAINT.ipynb
-Resynthesis_training_DeepGATE.ipynb
-Resynthesis_training_DeepGATE2.ipynb
-Resynthesis_training_DeepGATE3.ipynb
-Resynthesis_training_FGNN2.ipynb
-Resynthesis_training_NetlistGNN.ipynb
-Resynthesis_training_PolarGATE.ipynb
+Resynthesis_training/Resynthesis_training_GNN-RE.ipynb
+Resynthesis_training/Resynthesis_training_GNN4IP.ipynb
+Resynthesis_training/Resynthesis_training_AppGNN.ipynb
+Resynthesis_training/Resynthesis_training_TrojanSAINT.ipynb
+Resynthesis_training/Resynthesis_training_DeepGATE.ipynb
+Resynthesis_training/Resynthesis_training_DeepGATE2.ipynb
+Resynthesis_training/Resynthesis_training_DeepGATE3.ipynb
+Resynthesis_training/Resynthesis_training_FGNN2.ipynb
+Resynthesis_training/Resynthesis_training_NetlistGNN.ipynb
+Resynthesis_training/Resynthesis_training_PolarGATE.ipynb
 ```
 
 ---
@@ -54,44 +54,76 @@ A typical checkout is organized as follows:
 
 ```text
 Retrieval_Known_GNN_Works/
-├── AppGNN/
-├── DeepGate/
-├── DeepGate2/
-├── DeepGate3/
-├── FGNN2/
-├── GNN-RE/
-├── GNN4IP/
-├── GraphSAINT/
-├── NetlistGNN/
-├── PolarGate/
-├── TrojanSAINT/
+├── README.md
+├── Supplementary_Document.pdf
+├── Compare_encoder_time.ipynb
+├── Compute_cost.ipynb
+├── Hyperparameter_tuning_loss_impact.ipynb
+├── Practical_robustness.ipynb
+├── STaR vs ExhaustiveCheck.ipynb
 │
-├── Resynthesis_training_GNN-RE.ipynb
-├── Resynthesis_training_GNN4IP.ipynb
-├── Resynthesis_training_AppGNN.ipynb
-├── Resynthesis_training_TrojanSAINT.ipynb
-├── Resynthesis_training_DeepGATE.ipynb
-├── Resynthesis_training_DeepGATE2.ipynb
-├── Resynthesis_training_DeepGATE3.ipynb
-├── Resynthesis_training_FGNN2.ipynb
-├── Resynthesis_training_NetlistGNN.ipynb
-├── Resynthesis_training_PolarGATE.ipynb
+├── Resynthesis_dataset_generation/
+│   ├── GNN-RE.ipynb
+│   ├── Resynthesis_GNN-RE_datasets.ipynb
+│   ├── Resynthesis_GNN4IP_datasets.ipynb
+│   ├── Resynthesis_AppGNN_datasets.ipynb
+│   ├── Resynthesis_DeepGate_datasets.ipynb
+│   ├── Resynthesis_DeepGate2_datasets.ipynb
+│   ├── Resynthesis_DeepGate3_datasets.ipynb.ipynb
+│   ├── Resynthesis_FGNN2_datasets.ipynb
+│   ├── Resynthesis_NetlistGNN_datasets.ipynb
+│   └── Resynthesis_PolarGate_datasets.ipynb
 │
-├── Resynthesis_GNN-RE_datasets.ipynb
-├── Resynthesis_GNN4IP_datasets.ipynb
-├── Resynthesis_AppGNN_datasets.ipynb
-├── Resynthesis_TrojanSAINT_datasets.ipynb
-├── Resynthesis_DeepGate_datasets.ipynb
-├── Resynthesis_DeepGate2_datasets.ipynb
-├── Resynthesis_DeepGate3_datasets.ipynb
-├── Resynthesis_FGNN2_datasets.ipynb
-├── Resynthesis_NetlistGNN_datasets.ipynb
-├── Resynthesis_PolarGate_datasets.ipynb
+├── Resynthesis_training/
+│   ├── Resynthesis_TrojanSAINT_datasets.ipynb
+│   ├── Resynthesis_training_GNN-RE.ipynb
+│   ├── Resynthesis_training_GNN4IP.ipynb
+│   ├── Resynthesis_training_AppGNN.ipynb
+│   ├── Resynthesis_training_TrojanSAINT.ipynb
+│   ├── Resynthesis_training_DeepGATE.ipynb
+│   ├── Resynthesis_training_DeepGATE2.ipynb
+│   ├── Resynthesis_training_DeepGATE3.ipynb
+│   ├── Resynthesis_training_FGNN2.ipynb
+│   ├── Resynthesis_training_NetlistGNN.ipynb
+│   └── Resynthesis_training_PolarGATE.ipynb
 │
-└── Supplementary_Document.pdf
+└── STaR_budget_cost_hyperparameterTuning_robustness/
+    ├── _star_budgeted_ec/
+    ├── _star_budgeted_ec_v2/
+    ├── _star_budgeted_ec_v3/
+    ├── _star_budgeted_ec_v4/
+    ├── _star_cost_comparison/
+    ├── _star_full_gallery_cost/
+    ├── _star_full_gallery_cost_final/
+    ├── _star_full_gallery_cost_final_v4/
+    ├── _star_full_gallery_cost_v2/
+    ├── _star_hparam_sensitivity/
+    ├── _star_practical_robustness_v2/
+    ├── _star_practical_robustness_v2_all10/
+    └── _star_proxy_budgeted_verification/
 ```
 
-The older `Resynthesis_<WORK>_datasets.ipynb` notebooks reproduce the original parsing, test-set resynthesis, and diagnostic evaluation flow. The newer `Resynthesis_training_<WORK>.ipynb` notebooks implement the full STaR training workflow over all available netlists.
+The older `Resynthesis_dataset_generation/Resynthesis_<WORK>_datasets.ipynb` notebooks reproduce the original parsing, test-set resynthesis, and diagnostic evaluation flow (with `Resynthesis_training/Resynthesis_TrojanSAINT_datasets.ipynb` retained in the `Resynthesis_training/` directory). The newer `Resynthesis_training/Resynthesis_training_<WORK>.ipynb` notebooks implement the full STaR training workflow over all available netlists.
+
+---
+
+## Repository-Level Analysis and Evaluation Notebooks
+
+The repository-level analysis and evaluation notebooks are located at:
+
+```text
+Compare_encoder_time.ipynb
+Compute_cost.ipynb
+Hyperparameter_tuning_loss_impact.ipynb
+Practical_robustness.ipynb
+STaR vs ExhaustiveCheck.ipynb
+```
+
+Their generated budget, cost, hyperparameter-sensitivity, and robustness artifacts are organized under:
+
+```text
+STaR_budget_cost_hyperparameterTuning_robustness/
+```
 
 ---
 
@@ -134,7 +166,7 @@ where `All` aggregates the held-out test queries across `AOXN`, `Lib-A`, and `LU
 
 ## Training Notebook Workflow
 
-Each `Resynthesis_training_<WORK>.ipynb` notebook follows the same high-level structure.
+Each `Resynthesis_training/Resynthesis_training_<WORK>.ipynb` notebook follows the same high-level structure.
 
 ### Cell 1: Resynthesize All Netlists
 
@@ -276,16 +308,16 @@ The paper reports the best valid held-out test-set configuration for each method
 
 | Work | Main training notebook | Notes |
 |---|---|---|
-| GNN-RE | `Resynthesis_training_GNN-RE.ipynb` | Generates and trains on the GNN-RE reported STaR netlists. |
-| GNN4IP | `Resynthesis_training_GNN4IP.ipynb` | Reuses the GNN-RE resynthesized dataset because GNN4IP uses the same source netlist family. |
-| AppGNN | `Resynthesis_training_AppGNN.ipynb` | Resynthesizes all AppGNN netlists and evaluates native/custom AppGNN-style retrieval. |
-| TrojanSAINT | `Resynthesis_training_TrojanSAINT.ipynb` | Includes robust resynthesis handling and sampling-style native training. |
-| DeepGate | `Resynthesis_training_DeepGATE.ipynb` | Uses the reproduced DeepGate setup; may use the DeepGate2 dataset fallback. |
-| DeepGate2 | `Resynthesis_training_DeepGATE2.ipynb` | Resynthesizes and trains on the DeepGate2 dataset. |
-| DeepGate3 | `Resynthesis_training_DeepGATE3.ipynb` | Reuses DeepGate2-style dataset artifacts where appropriate. |
-| FGNN2 | `Resynthesis_training_FGNN2.ipynb` | Supports balanced identity selection for memory-safe training. |
-| NetlistGNN / CircuitGNN | `Resynthesis_training_NetlistGNN.ipynb` | Uses NetlistGNN/CircuitGNN-style graph construction and descriptor-enhanced retrieval. |
-| PolarGate | `Resynthesis_training_PolarGATE.ipynb` | Uses signed AIG-style graph data and PolarGate-style probability/signed-edge supervision. |
+| GNN-RE | `Resynthesis_training/Resynthesis_training_GNN-RE.ipynb` | Generates and trains on the GNN-RE reported STaR netlists. |
+| GNN4IP | `Resynthesis_training/Resynthesis_training_GNN4IP.ipynb` | Reuses the GNN-RE resynthesized dataset because GNN4IP uses the same source netlist family. |
+| AppGNN | `Resynthesis_training/Resynthesis_training_AppGNN.ipynb` | Resynthesizes all AppGNN netlists and evaluates native/custom AppGNN-style retrieval. |
+| TrojanSAINT | `Resynthesis_training/Resynthesis_training_TrojanSAINT.ipynb` | Includes robust resynthesis handling and sampling-style native training. |
+| DeepGate | `Resynthesis_training/Resynthesis_training_DeepGATE.ipynb` | Uses the reproduced DeepGate setup; may use the DeepGate2 dataset fallback. |
+| DeepGate2 | `Resynthesis_training/Resynthesis_training_DeepGATE2.ipynb` | Resynthesizes and trains on the DeepGate2 dataset. |
+| DeepGate3 | `Resynthesis_training/Resynthesis_training_DeepGATE3.ipynb` | Reuses DeepGate2-style dataset artifacts where appropriate. |
+| FGNN2 | `Resynthesis_training/Resynthesis_training_FGNN2.ipynb` | Supports balanced identity selection for memory-safe training. |
+| NetlistGNN / CircuitGNN | `Resynthesis_training/Resynthesis_training_NetlistGNN.ipynb` | Uses NetlistGNN/CircuitGNN-style graph construction and descriptor-enhanced retrieval. |
+| PolarGate | `Resynthesis_training/Resynthesis_training_PolarGATE.ipynb` | Uses signed AIG-style graph data and PolarGate-style probability/signed-edge supervision. |
 
 ---
 
@@ -294,14 +326,14 @@ The paper reports the best valid held-out test-set configuration for each method
 Run notebooks from the repository root:
 
 ```bash
-cd /home/rrk307/Desktop/rupesh_projects/Retrieval_Known_GNN_Works
+cd /path/to/Retrieval_Known_GNN_Works
 jupyter notebook
 ```
 
 Then open the desired notebook:
 
 ```text
-Resynthesis_training_<WORK>.ipynb
+Resynthesis_training/Resynthesis_training_<WORK>.ipynb
 ```
 
 Run cells in order:
@@ -314,7 +346,7 @@ Run cells in order:
 For example:
 
 ```text
-Resynthesis_training_DeepGATE3.ipynb
+Resynthesis_training/Resynthesis_training_DeepGATE3.ipynb
 ```
 
 Expected flow:
@@ -576,7 +608,7 @@ A typical reproduction workflow is:
 
 1. Clone or place all original circuit-GNN repositories under the repository root.
 2. Install Python, PyTorch, PyTorch Geometric, Yosys, and ABC.
-3. Open the relevant `Resynthesis_training_<WORK>.ipynb` notebook.
+3. Open the relevant `Resynthesis_training/Resynthesis_training_<WORK>.ipynb` notebook.
 4. Run Cell 1 to generate all reported STaR transformations.
 5. Run Cell 2 to verify resynthesis coverage.
 6. Run Cell 3 to obtain the native-style baseline.
@@ -668,7 +700,7 @@ rm -rf AppGNN/appgnn_functional_retrieval/star_native_appgnn_cell3
 rm -rf AppGNN/appgnn_functional_retrieval/star_custom_appgnn_cell4
 ```
 
-Then rerun the corresponding `Resynthesis_training_<WORK>.ipynb` notebook from Cell 1.
+Then rerun the corresponding `Resynthesis_training/Resynthesis_training_<WORK>.ipynb` notebook from Cell 1.
 
 Do not delete the original downloaded repository files unless you intend to reclone them.
 
@@ -719,4 +751,4 @@ This repository contains STaR adaptation code, reproduction notebooks, and evalu
 
 ## Summary
 
-STaR provides an end-to-end workflow for synthesis-transformation-aware whole-netlist retrieval. The `Resynthesis_training_<WORK>.ipynb` notebooks extend the earlier resynthesis-only evaluation flow by generating all reported transformations, verifying coverage, training native-style baselines, and training custom retrieval models. The final outputs support direct paper-table reporting for both classification-oriented and embedding-oriented circuit-GNN pipelines.
+STaR provides an end-to-end workflow for synthesis-transformation-aware whole-netlist retrieval. The `Resynthesis_training/Resynthesis_training_<WORK>.ipynb` notebooks extend the earlier resynthesis-only evaluation flow by generating all reported transformations, verifying coverage, training native-style baselines, and training custom retrieval models. The final outputs support direct paper-table reporting for both classification-oriented and embedding-oriented circuit-GNN pipelines.

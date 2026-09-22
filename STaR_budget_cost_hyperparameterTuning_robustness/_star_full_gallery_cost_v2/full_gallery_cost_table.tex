@@ -1,0 +1,37 @@
+\begin{table}[t]
+    \centering
+    \caption{Measured full-gallery computational cost. 
+    Rank-only timing reports complete descending ordering of 
+    precomputed STaR query--gallery scores and therefore excludes 
+    encoder inference and method-specific score generation. 
+    Exhaustive CEC reports measured ABC proof time after Yosys 
+    normalization for complete full-gallery sweeps, with a 
+    per-pair timeout of 120~s. 
+    GNN4IP uses the same circuit files as GNN-RE. 
+    ``--'' denotes an exhaustive CEC experiment that was not run 
+    or did not complete over the full gallery.}
+    \label{tab:full_gallery_cost}
+    \scriptsize
+    \setlength{\tabcolsep}{2.0pt}
+    \renewcommand{\arraystretch}{1.05}
+    \resizebox{\columnwidth}{!}{%
+    \begin{tabular}{@{}lrrrrr@{}}
+        \toprule
+        \textbf{Pipeline} & \textbf{Gallery} & \textbf{Rank Q} & \textbf{Rank-only} & \textbf{CEC Q} & \textbf{Exh. CEC} \\
+        & & & \textbf{(ms/q)} & & \textbf{(s/q)} \\
+        \midrule
+        GNN-RE & 37 & 111 & 0.0059 & -- & -- \\
+        GNN4IP & 37 & 99 & 0.0059 & -- & -- \\
+        AppGNN & 15 & 165 & 0.0050 & -- & -- \\
+        TrojanSAINT & 4 & 50 & 0.0049 & -- & -- \\
+        DeepGate & 1808 & 1000 & 0.0650 & -- & -- \\
+        DeepGate2 & 1808 & 1000 & 0.0485 & -- & -- \\
+        DeepGate3 & 1808 & 1000 & 0.0425 & -- & -- \\
+        FGNN2 & 497 & 1000 & 0.0128 & -- & -- \\
+        NetlistGNN & 16 & 176 & 0.0029 & -- & -- \\
+        PolarGate & 800 & 1000 & 0.0195 & -- & -- \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table}

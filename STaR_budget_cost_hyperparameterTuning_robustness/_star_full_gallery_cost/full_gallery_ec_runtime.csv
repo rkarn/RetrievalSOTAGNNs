@@ -1,0 +1,11 @@
+pipeline,ec_queries_requested_or_run,ec_complete_queries,ec_gallery_size,ec_checks_per_query,exhaustive_ec_mean_sec_per_query,exhaustive_ec_median_sec_per_query,mean_sec_per_check,true_source_proof_rate,total_timeouts,complete_measurement_available
+GNN-RE,1,0,37.0,,,,,,0.0,False
+GNN4IP,0,0,,,,,,,,False
+AppGNN,1,0,15.0,,,,,,0.0,False
+TrojanSAINT,1,0,4.0,,,,,,0.0,False
+DeepGate,0,0,,,,,,,,False
+DeepGate2,0,0,,,,,,,,False
+DeepGate3,0,0,,,,,,,,False
+FGNN2,0,0,,,,,,,,False
+NetlistGNN,0,0,,,,,,,,False
+PolarGate,0,0,,,,,,,,False

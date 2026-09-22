@@ -1,0 +1,11 @@
+pipeline,gallery_size,reported_r1,circuit_files_shared_with
+GNN-RE,37,0.4144,
+GNN4IP,37,0.0606,GNN-RE
+AppGNN,78,0.4316,
+TrojanSAINT,17,0.7451,
+DeepGate,1808,0.4464,
+DeepGate2,1808,0.2343,
+DeepGate3,1808,0.45,
+FGNN2,1000,1.0,
+NetlistGNN,80,0.8208,
+PolarGate,1792,0.5409,

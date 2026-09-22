@@ -1,0 +1,33 @@
+\begin{table}[t]
+    \centering
+    \caption{Measured full-gallery computational cost. Panel (a) reports complete ordering of a precomputed STaR query--gallery score vector using each pipeline's final gallery size; encoder inference and score generation are excluded. Panel (b) reports successful exhaustive ABC CEC measurements on held-out \texttt{AOXN} queries. Only runs that processed the complete gallery, formally proved the true source, and completed without unknown, timeout, or tool-failure outcomes are shown. No exhaustive CEC runtime is extrapolated.}
+    \label{tab:full_gallery_cost}
+    \scriptsize
+    \setlength{\tabcolsep}{2.5pt}
+    \renewcommand{\arraystretch}{1.04}
+    \resizebox{\columnwidth}{!}{%
+    \begin{tabular}{@{}lrrr@{}}
+        \toprule
+        \multicolumn{4}{c}{\textbf{(a) Full-gallery rank-only ordering}} \\
+        \textbf{Pipeline} & \textbf{Gallery} & \textbf{Mean ($\boldsymbol{\mu}$s/q)} & \textbf{P95 ($\boldsymbol{\mu}$s/q)} \\
+        \midrule
+        GNN-RE & 37 & 3.85 & 3.97 \\
+        GNN4IP & 37 & 3.71 & 3.90 \\
+        AppGNN & 78 & 4.72 & 4.87 \\
+        TrojanSAINT & 17 & 3.28 & 3.37 \\
+        DeepGate & 1808 & 77.0 & 93.2 \\
+        DeepGate2 & 1808 & 81.3 & 91.5 \\
+        DeepGate3 & 1808 & 77.1 & 91.5 \\
+        FGNN2 & 1000 & 35.5 & 45.9 \\
+        NetlistGNN & 80 & 4.61 & 4.67 \\
+        PolarGate & 1792 & 49.0 & 60.8 \\
+        \midrule
+        \multicolumn{4}{c}{\textbf{(b) Successful exhaustive CEC}} \\
+        \textbf{Pipeline} & \textbf{Gallery} & \textbf{CEC calls} & \textbf{CEC time (s/q)} \\
+        \midrule
+        NetlistGNN & 80 & 80 & 8.590 \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table}

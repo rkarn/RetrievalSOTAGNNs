@@ -1,0 +1,14 @@
+pipeline,backend,status,count
+AppGNN,yosys_equiv,timeout,117
+AppGNN,yosys_equiv,unknown_or_failed,3
+DeepGate,yosys_equiv,not_equiv_or_unproven,10
+DeepGate,yosys_equiv,unknown_or_failed,110
+DeepGate2,yosys_equiv,timeout,120
+DeepGate3,yosys_equiv,timeout,120
+FGNN2,yosys_equiv,timeout,120
+GNN-RE,yosys_equiv,timeout,48
+GNN-RE,yosys_equiv,unknown_or_failed,72
+GNN4IP,yosys_equiv,unknown_or_failed,120
+NetlistGNN,yosys_equiv,unknown_or_failed,120
+PolarGate,yosys_equiv,unknown_or_failed,120
+TrojanSAINT,yosys_equiv,unknown_or_failed,120

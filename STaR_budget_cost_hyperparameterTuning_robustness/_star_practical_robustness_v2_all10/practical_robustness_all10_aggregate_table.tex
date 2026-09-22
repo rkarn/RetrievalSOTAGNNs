@@ -1,0 +1,30 @@
+\begin{table}[t]
+    \centering
+    \caption{Aggregate practical robustness across all evaluated pipelines.
+    Values are weighted by the number of perturbed queries contributed by
+    each pipeline. EC-auto is out-of-the-box Yosys/ABC setup without
+    manually supplied PI/PO correspondence.}
+    \label{tab:practical_name_robustness}
+    \scriptsize
+    \setlength{\tabcolsep}{2.8pt}
+    \renewcommand{\arraystretch}{1.05}
+    \resizebox{\columnwidth}{!}{%
+    \begin{tabular}{@{}lrrrrrr@{}}
+        \toprule
+        \textbf{Perturbation} &
+        \textbf{N} &
+        \textbf{R@1} &
+        \textbf{R@10} &
+        \textbf{MRR} &
+        \textbf{EC-auto cert.} &
+        \textbf{EC fail/unk.} \\
+        \midrule
+        Internal rename & 98 & 1.000 & 1.000 & 1.000 & 0.867 & 0.133 \\
+        PI/PO rename & 98 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 \\
+        Port-order shuffle & 98 & 0.980 & 1.000 & 0.990 & 0.867 & 0.133 \\
+        Assignment rewrite & 98 & 0.551 & 0.704 & 0.610 & 0.602 & 0.398 \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table}

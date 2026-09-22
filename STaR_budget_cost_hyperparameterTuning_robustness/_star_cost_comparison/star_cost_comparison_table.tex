@@ -1,0 +1,79 @@
+\begin{table*}[t]
+    \centering
+    \caption{Inference-time cost comparison for source-equivalence search.
+    STaR performs one ranking operation over the sampled original-gallery set,
+    whereas exhaustive equivalence checking compares each query against every
+    sampled gallery candidate. STaR+EC@\(K\) first ranks the gallery and then
+    applies Yosys equivalence checking only to the top-\(K\) retrieved candidates.
+    Runtime is the mean wall-clock time per query over sampled held-out queries;
+    memory is the peak resident set size observed during the measured operation.
+    STaR is a retrieval/filtering layer and does not replace formal equivalence proof.}
+    \label{tab:cost_comparison}
+    \scriptsize
+    \setlength{\tabcolsep}{2.4pt}
+    \renewcommand{\arraystretch}{1.06}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}llrclcc@{}}
+        \toprule
+        \textbf{Pipeline} &
+        \textbf{Method} &
+        \textbf{Gallery} &
+        \textbf{Queries} &
+        \textbf{Checks/query} &
+        \textbf{Time/query (s)} &
+        \textbf{Peak mem. (GB)} \\
+        \midrule
+        GNN-RE & STaR ranking & 20 & 6 & 1 rank over 20 & 6.04e-06 & 0.64 \\
+         & Exhaustive EC & 20 & 6 & 20 EC & 600.4 & 0.65 \\
+         & STaR+EC@5 & 20 & 6 & 1 rank + 5 EC & 149.9 & 0.65 \\
+         & STaR+EC@10 & 20 & 6 & 1 rank + 10 EC & 299.9 & 0.65 \\
+        \midrule
+        GNN4IP & STaR ranking & 20 & 6 & 1 rank over 20 & 1.07e-05 & 0.82 \\
+         & Exhaustive EC & 20 & 6 & 20 EC & 21.08 & 0.05 \\
+         & STaR+EC@5 & 20 & 6 & 1 rank + 5 EC & 4.71 & 0.82 \\
+         & STaR+EC@10 & 20 & 6 & 1 rank + 10 EC & 9.57 & 0.82 \\
+        \midrule
+        AppGNN & STaR ranking & 9 & 6 & 1 rank over 9 & 9.56e-06 & 0.82 \\
+         & Exhaustive EC & 9 & 6 & 9 EC & 164.0 & 0.24 \\
+         & STaR+EC@5 & 9 & 6 & 1 rank + 5 EC & 91.10 & 0.82 \\
+         & STaR+EC@10 & 9 & 6 & 1 rank + 9 EC & 164.0 & 0.82 \\
+        \midrule
+        TrojanSAINT & STaR ranking & 20 & 6 & 1 rank over 20 & 1.04e-05 & 0.82 \\
+         & Exhaustive EC & 20 & 6 & 20 EC & 283.8 & 0.15 \\
+         & STaR+EC@5 & 20 & 6 & 1 rank + 5 EC & 66.66 & 0.82 \\
+         & STaR+EC@10 & 20 & 6 & 1 rank + 10 EC & 139.4 & 0.82 \\
+        \midrule
+        DeepGate & STaR ranking & 17 & 6 & 1 rank over 17 & 6.90e-06 & 0.82 \\
+         & Exhaustive EC & 17 & 6 & 17 EC & 26.40 & 0.12 \\
+         & STaR+EC@5 & 17 & 6 & 1 rank + 5 EC & 7.72 & 0.82 \\
+         & STaR+EC@10 & 17 & 6 & 1 rank + 10 EC & 11.72 & 0.82 \\
+        \midrule
+        DeepGate2 & STaR ranking & 17 & 6 & 1 rank over 17 & 1.25e-05 & 0.82 \\
+         & Exhaustive EC & 17 & 6 & 17 EC & 511.0 & -- \\
+         & STaR+EC@5 & 17 & 6 & 1 rank + 5 EC & 150.3 & 0.82 \\
+         & STaR+EC@10 & 17 & 6 & 1 rank + 10 EC & 300.6 & 0.82 \\
+        \midrule
+        DeepGate3 & STaR ranking & 20 & 6 & 1 rank over 20 & 6.71e-06 & 0.82 \\
+         & Exhaustive EC & 20 & 6 & 20 EC & 601.2 & -- \\
+         & STaR+EC@5 & 20 & 6 & 1 rank + 5 EC & 150.3 & 0.82 \\
+         & STaR+EC@10 & 20 & 6 & 1 rank + 10 EC & 300.6 & 0.82 \\
+        \midrule
+        FGNN2 & STaR ranking & 4 & 6 & 1 rank over 4 & 1.85e-05 & 2.50 \\
+         & Exhaustive EC & 4 & 6 & 4 EC & 52.31 & 0.19 \\
+         & STaR+EC@5 & 4 & 6 & 1 rank + 4 EC & 52.31 & 2.50 \\
+         & STaR+EC@10 & 4 & 6 & 1 rank + 4 EC & 52.31 & 2.50 \\
+        \midrule
+        NetlistGNN & STaR ranking & 9 & 6 & 1 rank over 9 & 1.73e-05 & 2.50 \\
+         & Exhaustive EC & 9 & 6 & 9 EC & 9.93 & 0.05 \\
+         & STaR+EC@5 & 9 & 6 & 1 rank + 5 EC & 5.06 & 2.50 \\
+         & STaR+EC@10 & 9 & 6 & 1 rank + 9 EC & 9.93 & 2.50 \\
+        \midrule
+        PolarGate & STaR ranking & 17 & 6 & 1 rank over 17 & 9.50e-06 & 2.50 \\
+         & Exhaustive EC & 17 & 6 & 17 EC & 12.07 & 0.03 \\
+         & STaR+EC@5 & 17 & 6 & 1 rank + 5 EC & 3.77 & 2.50 \\
+         & STaR+EC@10 & 17 & 6 & 1 rank + 10 EC & 7.34 & 2.50 \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \vspace{-8pt}
+\end{table*}

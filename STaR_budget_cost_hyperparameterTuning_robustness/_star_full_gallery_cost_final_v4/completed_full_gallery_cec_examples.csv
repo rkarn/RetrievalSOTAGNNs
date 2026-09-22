@@ -1,0 +1,2 @@
+pipeline,formal_corpus,query_source,query_task,gallery_size,cec_calls,equivalent,not_equivalent,interface_mismatch,timeouts,unknown,tool_failures,true_source_proven,normalization_sec,cec_solver_sec_per_query,cec_sweep_wall_sec,complete
+NetlistGNN,NetlistGNN,superblue19iter0900part00062,AOXN,80,80,1,79,0,0,0,0,True,28.04924050811678,8.589996768161654,17.437808813992888,True

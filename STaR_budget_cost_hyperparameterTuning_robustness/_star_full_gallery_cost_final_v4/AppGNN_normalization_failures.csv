@@ -1,0 +1,798 @@
+pipeline,source_key,source_file,status,log
+AppGNN,trainaddmul16bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_16_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\NAND2_X1' referenced in module `\add_mul_16_bit' in cell `\multiplier_1/U2' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_16_bit.\multiplier_1/U242.A1 is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U234.A2 is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U309.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U342.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U406.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U468.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U424.S is used but has no driver.
+ERROR: Found 7 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\NAND2_X1' referenced in module `\add_mul_16_bit' in cell `\multiplier_1/U2' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_16_bit.\multiplier_1/U242.A1 is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U234.A2 is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U309.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U342.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U406.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U468.S is used but has no driver.
+Warning: Wire add_mul_16_bit.\multiplier_1/U424.S is used but has no driver.
+ERROR: Found 7 problems in 'check -assert'.
+"
+AppGNN,trainaddmul32bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_32_bit.v,all_strategies_failed,"_32_bit.\multiplier_1/U1318.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1379.A2 is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1361.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1346.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1482.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1587.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1629.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1710.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1211.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1677.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1062.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U2825.S is used but has no driver.
+ERROR: Found 13 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\FA_X1' referenced in module `\add_mul_32_bit' in cell `\multiplier_1/intadd_0_U8' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_32_bit.\multiplier_1/U1286.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1318.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1379.A2 is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1361.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1346.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1482.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1587.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1629.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1710.A is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1211.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1677.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U1062.S is used but has no driver.
+Warning: Wire add_mul_32_bit.\multiplier_1/U2825.S is used but has no driver.
+ERROR: Found 13 problems in 'check -assert'.
+"
+AppGNN,trainaddmul64bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_64_bit.v,all_strategies_failed,"\add_mul_64_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_64_bit.\multiplier_1/U2066.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1974.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2162.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2363.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2434.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2574.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2642.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2676.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2706.A1 is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2698.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2595.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2781.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U1250.A1 is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2936.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U2956.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3056.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3029.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3260.CI is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3281.A is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3430.CI is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3618.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3773.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U3987.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U4097.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U4253.CI is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U4417.S is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U4593.CI is used but has no driver.
+Warning: Wire add_mul_64_bit.\multiplier_1/U5589.S is used but has no driver.
+ERROR: Found 28 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcombine16bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_combine_16_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\OR2_X2' referenced in module `\add_mul_combine_16_bit' in cell `\multiplier_1/U2' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U346.A1 is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U205.A2 is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U326.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U449.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U464.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U508.A is used but has no driver.
+ERROR: Found 6 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\OR2_X2' referenced in module `\add_mul_combine_16_bit' in cell `\multiplier_1/U2' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U346.A1 is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U205.A2 is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U326.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U449.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U464.S is used but has no driver.
+Warning: Wire add_mul_combine_16_bit.\multiplier_1/U508.A is used but has no driver.
+ERROR: Found 6 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcombine32bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_combine_32_bit.v,all_strategies_failed,"1/U1103.A2 is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1085.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1069.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1167.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1241.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1276.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1436.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1459.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1593.S is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\INV_X1' referenced in module `\add_mul_combine_32_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U856.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U958.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1024.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1047.CI is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1110.A1 is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1103.A2 is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1085.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1069.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1167.A is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1241.B is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1276.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1436.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1459.S is used but has no driver.
+Warning: Wire add_mul_combine_32_bit.\multiplier_1/U1593.S is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcombine64bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_combine_64_bit.v,all_strategies_failed,"lier_1/U4723.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U4635.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U4812.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5003.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5087.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5233.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5200.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5292.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5385.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5420.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5447.A1 is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5439.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5500.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5563.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5620.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5655.CI is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5353.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5811.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U5898.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U6038.CI is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U6239.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U6572.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U6748.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U6760.CI is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U6971.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U7211.S is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U7416.CI is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U7507.A is used but has no driver.
+Warning: Wire add_mul_combine_64_bit.\multiplier_1/U7678.S is used but has no driver.
+ERROR: Found 29 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcomp16bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_comp_16_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\INV_X1' referenced in module `\add_mul_comp_16_bit' in cell `\comparator_1/U6' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U583.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U670.A2 is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U702.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U331.A1 is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\INV_X1' referenced in module `\add_mul_comp_16_bit' in cell `\comparator_1/U6' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U583.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U670.A2 is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U702.S is used but has no driver.
+Warning: Wire add_mul_comp_16_bit.\multiplier_1/U331.A1 is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcomp32bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_comp_32_bit.v,all_strategies_failed,"ed but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1452.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1576.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1673.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1713.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1789.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1325.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1757.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1172.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2884.S is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\OAI21_X2' referenced in module `\add_mul_comp_32_bit' in cell `\comparator_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1120.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1395.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1426.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1485.A2 is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1467.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1452.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1576.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1673.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1713.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1789.A is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1325.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1757.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U1172.S is used but has no driver.
+Warning: Wire add_mul_comp_32_bit.\multiplier_1/U2884.S is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcomp64bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_comp_64_bit.v,all_strategies_failed,"plier_1/U2230.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2265.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2315.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2448.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2523.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2620.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2656.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1086.A2 is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U1296.A1 is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2706.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2761.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2817.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2859.CI is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2901.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U2937.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U3071.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U3045.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U3253.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U3451.CI is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U3723.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U3680.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U3970.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U4009.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U4200.CI is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U4346.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U4461.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U4725.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U4949.A is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U5642.S is used but has no driver.
+Warning: Wire add_mul_comp_64_bit.\multiplier_1/U5595.S is used but has no driver.
+ERROR: Found 30 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcompsub16bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_comp_sub_16_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\INV_X1' referenced in module `\add_mul_comp_sub_16_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U369.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U454.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U466.A2 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U573.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U529.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U306.A2 is used but has no driver.
+ERROR: Found 6 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\INV_X1' referenced in module `\add_mul_comp_sub_16_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U369.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U454.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U466.A2 is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U573.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U529.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_16_bit.\multiplier_1/U306.A2 is used but has no driver.
+ERROR: Found 6 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcompsub32bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_comp_sub_32_bit.v,all_strategies_failed,"river.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1632.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1421.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1826.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2738.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U169.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U167.A2 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1191.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1116.S is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\FA_X1' referenced in module `\add_mul_comp_sub_32_bit' in cell `\multiplier_1/intadd_0_U7' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1557.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1584.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1693.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1718.CI is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1754.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1739.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1632.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1826.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U2738.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U169.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U167.A2 is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1191.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1116.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_32_bit.\multiplier_1/U1421.S is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+"
+AppGNN,trainaddmulcompsub64bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_comp_sub_64_bit.v,all_strategies_failed,"cells.v:456)
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2296.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2211.CI is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2458.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2537.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2670.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2846.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2918.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2950.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2968.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U1245.A1 is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U2874.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3012.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3056.A is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3135.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3126.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3219.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3265.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3460.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3420.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3622.CI is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3895.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U3833.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U4153.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U4433.CI is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U4380.CI is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U4634.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U4941.CI is used but has no driver.
+Warning: Wire add_mul_comp_sub_64_bit.\multiplier_1/U4887.S is used but has no driver.
+ERROR: Found 28 problems in 'check -assert'.
+"
+AppGNN,trainaddmulmix16bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_mix_16_bit.v,all_strategies_failed,"_mul_mix_16_bit.\multiplier_1/U297.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U315.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U340.CI is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U365.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U397.A is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U414.CI is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U466.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U531.A is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U260.A2 is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U123.A2 is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\INV_X1' referenced in module `\add_mul_mix_16_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U248.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U238.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U256.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U281.A is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U297.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U315.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U340.CI is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U365.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U397.A is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U414.CI is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U466.S is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U531.A is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U260.A2 is used but has no driver.
+Warning: Wire add_mul_mix_16_bit.\multiplier_1/U123.A2 is used but has no driver.
+ERROR: Found 14 problems in 'check -assert'.
+"
+AppGNN,trainaddmulmix32bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_mix_32_bit.v,all_strategies_failed,"multiplier_1/U821.A1 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U813.A2 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U793.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U776.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U932.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1057.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1219.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1386.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1411.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1663.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2782.S is used but has no driver.
+ERROR: Found 13 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\FA_X1' referenced in module `\add_mul_mix_32_bit' in cell `\multiplier_1/intadd_0_U7' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U709.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U748.CI is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U821.A1 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U813.A2 is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U793.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U776.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U932.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1057.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1219.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1386.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1411.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U1663.S is used but has no driver.
+Warning: Wire add_mul_mix_32_bit.\multiplier_1/U2782.S is used but has no driver.
+ERROR: Found 13 problems in 'check -assert'.
+"
+AppGNN,trainaddmulmix64bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_mix_64_bit.v,all_strategies_failed,"_1/intadd_0_U4' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2458.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2502.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2667.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2756.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2946.B is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2943.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3004.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3094.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3141.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3172.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2078.A2 is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U1427.A1 is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3114.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3118.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3292.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3265.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3487.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3450.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3667.CI is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U3998.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U4216.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U4258.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U4614.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U4714.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U4971.S is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U2359.A2 is used but has no driver.
+Warning: Wire add_mul_mix_64_bit.\multiplier_1/U1579.I is used but has no driver.
+ERROR: Found 27 problems in 'check -assert'.
+"
+AppGNN,trainaddmulsub16bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_sub_16_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\NOR2_X1' referenced in module `\add_mul_sub_16_bit' in cell `\multiplier_1/U6' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U389.A1 is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U168.A2 is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U365.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U481.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U499.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U546.S is used but has no driver.
+ERROR: Found 6 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\NOR2_X1' referenced in module `\add_mul_sub_16_bit' in cell `\multiplier_1/U6' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U389.A1 is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U168.A2 is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U365.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U481.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U499.S is used but has no driver.
+Warning: Wire add_mul_sub_16_bit.\multiplier_1/U546.S is used but has no driver.
+ERROR: Found 6 problems in 'check -assert'.
+"
+AppGNN,trainaddmulsub32bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_sub_32_bit.v,all_strategies_failed,"U1207.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1295.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1358.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1373.CI is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1538.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1639.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1944.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1235.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1050.A2 is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1137.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1161.CI is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1192.S is used but has no driver.
+ERROR: Found 12 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\FA_X1' referenced in module `\add_mul_sub_32_bit' in cell `\multiplier_1/intadd_0_U7' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1373.CI is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1538.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1639.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1944.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1137.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1161.CI is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1235.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1050.A2 is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1207.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1192.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1295.S is used but has no driver.
+Warning: Wire add_mul_sub_32_bit.\multiplier_1/U1358.S is used but has no driver.
+ERROR: Found 12 problems in 'check -assert'.
+"
+AppGNN,trainaddmulsub64bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Train_add_mul_sub_64_bit.v,all_strategies_failed,"ate logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\FA_X1' referenced in module `\add_mul_sub_64_bit' in cell `\multiplier_1/intadd_0_U8' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1496.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1574.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1955.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2013.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2118.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2218.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2269.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2302.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2332.A1 is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2323.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2238.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2245.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2478.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2452.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2700.CI is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2721.CI is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U2875.CI is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3122.A is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3355.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3681.CI is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U3928.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U4192.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U4362.B is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U1805.S is used but has no driver.
+Warning: Wire add_mul_sub_64_bit.\multiplier_1/U8838.S is used but has no driver.
+ERROR: Found 25 problems in 'check -assert'.
+"
+AppGNN,validateaddmul8bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Validate_add_mul_8_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\AND2_X1' referenced in module `\add_mul_8_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_8_bit.\multiplier_1/U304.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U313.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U219.A2 is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U110.A1 is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\AND2_X1' referenced in module `\add_mul_8_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_8_bit.\multiplier_1/U219.A2 is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U304.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U313.S is used but has no driver.
+Warning: Wire add_mul_8_bit.\multiplier_1/U110.A1 is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+"
+AppGNN,validateaddmulcombine8bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Validate_add_mul_combine_8_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\NOR2_X1' referenced in module `\add_mul_combine_8_bit' in cell `\multiplier_1/U3' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U123.A2 is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U295.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U263.S is used but has no driver.
+ERROR: Found 3 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\NOR2_X1' referenced in module `\add_mul_combine_8_bit' in cell `\multiplier_1/U3' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U123.A2 is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U295.S is used but has no driver.
+Warning: Wire add_mul_combine_8_bit.\multiplier_1/U263.S is used but has no driver.
+ERROR: Found 3 problems in 'check -assert'.
+"
+AppGNN,validateaddmulcomp8bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Validate_add_mul_comp_8_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\OAI22_X2' referenced in module `\add_mul_comp_8_bit' in cell `\comparator_1/U12' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U286.B is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U10.A1 is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U102.A2 is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U157.A2 is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\OAI22_X2' referenced in module `\add_mul_comp_8_bit' in cell `\comparator_1/U12' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U157.A2 is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U10.A1 is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U286.B is used but has no driver.
+Warning: Wire add_mul_comp_8_bit.\multiplier_1/U102.A2 is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+"
+AppGNN,validateaddmulcompsub8bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Validate_add_mul_comp_sub_8_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\INV_X1' referenced in module `\add_mul_comp_sub_8_bit' in cell `\multiplier_1/U4' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U264.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U119.A2 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U144.A2 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U132.A1 is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\INV_X1' referenced in module `\add_mul_comp_sub_8_bit' in cell `\multiplier_1/U4' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U264.S is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U119.A2 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U144.A2 is used but has no driver.
+Warning: Wire add_mul_comp_sub_8_bit.\multiplier_1/U132.A1 is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+"
+AppGNN,validateaddmulmix8bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Validate_add_mul_mix_8_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\OAI21_X1' referenced in module `\add_mul_mix_8_bit' in cell `\multiplier_1/U2' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U232.S is used but has no driver.
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U152.A2 is used but has no driver.
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U188.S is used but has no driver.
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U196.S is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\OAI21_X1' referenced in module `\add_mul_mix_8_bit' in cell `\multiplier_1/U2' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U188.S is used but has no driver.
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U196.S is used but has no driver.
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U152.A2 is used but has no driver.
+Warning: Wire add_mul_mix_8_bit.\multiplier_1/U232.S is used but has no driver.
+ERROR: Found 4 problems in 'check -assert'.
+"
+AppGNN,validateaddmulsub8bit,/data/desktop/rrk307/rupesh_projects/Retrieval_Known_GNN_Works/AppGNN/appgnn_functional_retrieval/star_resynthesized_netlists_reported8/Original/Validate_add_mul_sub_8_bit.v,all_strategies_failed,"[icells_no_library] failed
+
+ERROR: Module `\NAND2_X1' referenced in module `\add_mul_sub_8_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U110.A2 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U164.A2 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U121.A1 is used but has no driver.
+ERROR: Found 3 problems in 'check -assert'.
+
+
+[icells_plus_simcells] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+ERROR: Module `\NAND2_X1' referenced in module `\add_mul_sub_8_bit' in cell `\multiplier_1/U1' is not part of the design.
+
+
+[icells_simcells_lib_appgnn_star_inferred_cell_models.v] failed
+
+Warning: Yosys has only limited support for tri-state logic at the moment. (/home/rrk307/yosys/techlibs/common/simcells.v:456)
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U110.A2 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U164.A2 is used but has no driver.
+Warning: Wire add_mul_sub_8_bit.\multiplier_1/U121.A1 is used but has no driver.
+ERROR: Found 3 problems in 'check -assert'.
+"
