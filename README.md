@@ -2,7 +2,7 @@
 
 This repository contains the source code, Jupyter notebooks, resynthesis flows, training scripts, and evaluation utilities for **STaR: Synthesis-Transformation-Aware Retrieval for Functional Similarity Search in Circuit GNNs**.
 
-## [Supplementary document](Supplementary_Document.pdf) provide additional results that were omitted in the main paper due to space constraints. It also contains the results from the Anonymous ASPDAC 2027 paper titled "Functionality-Aware Is Not Synthesis-Invariant: An End-to-End Audit of Circuit-GNN Representations" that are referred to in the paper. 
+## [Supplementary document](Supplementary_Document.pdf) provide additional results that were omitted in the main paper due to space constraints. It also contains the results from the ASPDAC 2027 paper titled "Functionality-Aware Is Not Synthesis-Invariant: An End-to-End Audit of Circuit-GNN Representations" that are referred to in the paper. 
 
 STaR studies whether circuit graph neural network (GNN) representations remain discriminative when a gate-level netlist is transformed by function-preserving synthesis. The core retrieval task is simple: given a transformed query netlist, rank a gallery of original netlists so that the correct source circuit appears near the top. This makes synthesis robustness measurable through whole-netlist retrieval metrics rather than only through native task accuracy, node-level prediction quality, or pairwise similarity.
 
