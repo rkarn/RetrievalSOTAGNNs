@@ -728,7 +728,7 @@ If you use this repository, cite the STaR paper and the corresponding original c
 ```bibtex
 @article{star2026retrieval,
   title={STaR: Synthesis-Transformation-Aware Retrieval for Functional Similarity Search in Circuit GNNs},
-  author={Anonymous},
+  author={Rupesh Raj Karn},
   year={2026}
 }
 ```
